@@ -18,7 +18,7 @@ Perform a full upgrade of the system, reboot, and then run the following command
 sudo pkg install gershwin-desktop
 ```
 
-The ISO takes care of this but For the best expereince also migrate your home user folder replacing username with your username:
+The ISO takes care of this but for the best experience also migrate your home user folder replacing username with your username:
 
 ```
 sudo pkg install rsync
