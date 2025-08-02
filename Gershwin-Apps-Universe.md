@@ -1,4 +1,4 @@
-This page is for tracking GNUstep third party application downloads.  It will be for planning an objective app to make these a 1 click install process.
+This page is for tracking GNUstep third party application downloads.  This information will be used for planning an objective C app to produce a 1 click install process for all known apps.
 
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Application Name | Source URL | Description
