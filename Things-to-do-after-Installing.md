@@ -1,4 +1,4 @@
-The current community preview offers booting directly to a GNUstep based desktop environment.  It uses xfce-panel with vala-panel-app-menu along with dbuskit to provide global menus for both GNUstep and non GNUstep apps.  It uses xfce window manager as the window manager.  It provides some additional features to make GNUstep minimize, restore behavior work the same as non GNUstep apps in dock.
+The current community preview offers booting directly to a GNUstep based desktop environment.  It uses xfce-panel with vala-panel-app-menu along with dbuskit to provide global menus for both GNUstep and non GNUstep apps.  It uses xfce window manager as the window manager.  These components are being replaced as the project evolves with more GNUstep native solutions but are intended to demonstrate a high level of GNUstep integration with non GNUstep applications. 
 
 Here is a snapshot of the functionality included in the current preview:
 
