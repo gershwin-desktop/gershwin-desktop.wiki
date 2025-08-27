@@ -26,6 +26,7 @@ After this after download, build and install Workspace from sources by run the f
 ```
 git clone https://github.com/gershwin-desktop/gershwin-workspace.git
 cd gershwin-workspace
+./configure
 gmake
 sudo -E gmake install
 openapp GWorkspace
