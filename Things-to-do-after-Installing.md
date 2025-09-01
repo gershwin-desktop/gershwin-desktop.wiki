@@ -19,6 +19,6 @@ https://github.com/gershwin-desktop/gershwin-wrapper-tools
 
 As wrappers are created, validated they can be contributed to the gershwin-universe-wrappers repo by making a fork, creating a PR.  These will eventually be part of an app store where the install process will be automated.
 
-This repo can also be used to install applications for GNUstep that are known to work well with Gershwin integrations
+This repo can also be used to install GNUstep applications that are known to work well or have been fixed to work with with Gershwin integrations
 
 https://github.com/gershwin-desktop/gershwin-universe-apps
