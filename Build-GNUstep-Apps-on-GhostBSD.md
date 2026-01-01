@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is outdated. Use https://github.com/gershwin-desktop/gershwin-build instead.
+
 GhostBSD by default does not include libraries and tools needed to build applications.  Run the following commands to install the necessary additional packages for this:
 
 ```
