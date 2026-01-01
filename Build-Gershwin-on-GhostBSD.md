@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is outdated. Use https://github.com/gershwin-desktop/gershwin-build instead.
+
 This article explains how to build some of the Gershwin components using another desktop.  This is for advanced developers who want to work on components that are normally provided by package.  This will result in a very plain installation with no global defaults for GNUstep or extra preferences for integrations.
 
 ```
