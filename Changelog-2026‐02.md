@@ -1,5 +1,7 @@
 Covering the month leading up to the GNUstep Official Meeeting on 2026-02-14
 
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/39d50bf7-9e4c-49e1-8b4b-58ea79079f86" />
+
 # Snow Gershwin
 
 > [!NOTE]
