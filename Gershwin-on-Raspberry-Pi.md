@@ -8,7 +8,7 @@ Known to build on FreeBSD 15 on Raspberry Pi 4. The resulting system can also ru
 
 ## Raspberry Pi OS (Debian)
 
-Official Raspberry Pi OS image
+Official Raspberry Pi OS image. If you use the desktop version, then LoginWindow will give you the option to log into the Raspberry Pi OS desktop or into the Gershwin desktop.
 
 ## Devuan
 
