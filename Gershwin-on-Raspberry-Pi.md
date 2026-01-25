@@ -1,6 +1,12 @@
 Gershwin is known to build and run very well on the Raspberry Pi 5/500. It builds in acceptable time and is usable well on the Raspberry Pi 4. It might build (untested) and is usable for light tasks on Raspberry Pi 3 and Raspberry Pi Zero 2 (the latter has only 256 MB of RAM).
 
-## Raspberry Pi OS
+## FreeBSD
+
+FreeBSD 15 seemingly doesn't have good support for Raspberry Pi 5/500 yet (to be verified). Hence we recommend Linux (see below) for these until they are supported better by FreeBSD.
+
+Known to build on FreeBSD 15 on Raspberry Pi 4. The resulting system can also run on Raspberry Pi 3 and Raspberry Pi Zero 2.
+
+## Raspberry Pi OS (Debian)
 
 Official Raspberry Pi OS image
 
