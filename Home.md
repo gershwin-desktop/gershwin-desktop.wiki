@@ -5,9 +5,9 @@ Follow https://github.com/gershwin-desktop/gershwin-build instructions.
 ## Live ISOs
 
 For testing, there are Live ISOs available at
-* https://github.com/gershwin-on-ghostbsd (also want: FreeBSD)
-* https://github.com/gershwin-on-arch (also want: Artix)
-* https://github.com/gershwin-on-debian (also want: Devuan)
+* https://github.com/gershwin-desktop/gershwin-on-ghostbsd(also want: FreeBSD)
+* https://github.com/gershwin-desktop/gershwin-on-arch (also want: Artix)
+* https://github.com/gershwin-desktop/gershwin-on-debian (also want: Devuan)
 
 ## Raspberry Pi
 
