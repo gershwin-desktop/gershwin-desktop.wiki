@@ -1,16 +1,27 @@
-## Devuan on Raspberry Pi 5/500
+Gershwin is known to build and run very well on the Raspberry Pi 5/500. It builds in acceptable time and is usable well on the Raspberry Pi 4. It might build (untested) and is usable for light tasks on Raspberry Pi 3 and Raspberry Pi Zero 2 (the latter has only 256 MB of RAM).
+
+## Raspberry Pi OS
+
+Official Raspberry Pi OS image
+
+## Devuan
+
+https://arm-files.devuan.org/RaspberryPi%20Latest%20Builds/, file `rpi-5-devuan-excalibur-*-arm64-ext4-*.zip`
 
 > [!CAUTION]
 > As of January 25, 2026 this in known to be broken.
 
-Using the Raspberry Pi Imager tool, flash the following zip file to a microSD card (it creates the partitions automatically):
-https://arm-files.devuan.org/RaspberryPi%20Latest%20Builds/rpi-5-devuan-excalibur-6.12.62-arm64-ext4-2025-12-21-0316.zip
-
-The rest is done via SSH, which is preconfigured on the Devuan image.
+SSH is preconfigured and enabled on the Devuan images.
 
 ```
 ssh devuan@devuanpi.local # Password: devuan
 ```
+
+## Instructions
+
+Using the Raspberry Pi Imager tool, flash the OS image file to a microSD card (it creates the partitions automatically).
+
+The rest is done via SSH, which is preconfigured on the Devuan image.
 
 Then follow https://github.com/gershwin-desktop/gershwin-build standard procedure:
 
@@ -23,8 +34,4 @@ sudo ./bootstrap.sh
 sudo make install
 ```
 
-Finally, run `/System/Library/Scripts/SystemPrepare.sh`. It will configure the system to boot straight into Gershwin Desktop.
-
-## Raspberry Pi OS
-
-Should work similar as the above, but has not been tested yet.
+Finally, run `/System/Library/Scripts/SystemPrepare.sh`. It will configure the system to boot straight into Gershwin Desktop. Reboot the system when it is done.
