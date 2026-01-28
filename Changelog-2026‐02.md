@@ -32,7 +32,11 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-02-14
 
 ---
 
-## ItemsFlow
+## MCP server to drive Gershwin Desktop and applications via AI agents
+
+https://github.com/gershwin-desktop/gershwin-components/blob/main/UIBridge/USAGE.md#vscode-integration
+
+## "ItemFlow"
 
 * OpenGL based view to browse through graphical items
 
