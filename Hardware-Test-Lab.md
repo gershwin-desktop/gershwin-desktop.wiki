@@ -13,3 +13,5 @@ We are interested in getting Gershwin to run on a variety of systems and archite
 | Tanix TX92 "TV Box"   | 2GB? | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
 | X96 "TV Box" s905x    | 2GB  | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
 | Pine A64              | 2GB  | Debian     | Yes | Slow  | probonopd | FreeBSD supposed to work but no HDMI in 15? |
+| Lenovo T420           | 8GB  | FreeBSD 15 | Yes | Yes   | pkgdemon  | Also GhostBSD |
+| Raspberry Pi 500+     | 16GB | Devuan     | Yes | Yes   | pkgdemon  | |
