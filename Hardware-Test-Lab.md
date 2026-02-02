@@ -12,3 +12,4 @@ We are interested in getting Gershwin to run on a variety of systems and archite
 | Raspberry Pi Zero 2   | 256M | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
 | Tanix TX92 "TV Box"   | 2GB? | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
 | X96 "TV Box" s905x    | 2GB  | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
+| Pine A64              | 2GB  | Debian     | Yes | Slow  | probonopd | FreeBSD supposed to work but no HDMI in 15? |
