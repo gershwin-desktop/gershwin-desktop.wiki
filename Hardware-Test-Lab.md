@@ -1,13 +1,14 @@
 We are interested in getting Gershwin to run on a variety of systems and architectures, including low-spec ones.
 
-| Machine               | RAM  | OS         | Run | Build | Contact   |
-| ---                   | ---  |  ---       | --- | ---   | ---       |
-| 11gen Intel Framework | 16GB | FreeBSD 15 | Yes | Yes   | probonopd |
-| Acer Revo RL85        | 4GB  | FreeBSD 15 | Yes | Yes   | probonopd |
-| Raspberry Pi 500      | 8GB  | Devuan     | Yes | Yes   | probonopd |
-| Raspberry Pi 5        | 4GB  | Devuan     | Yes | Yes   | probonopd |
-| Raspberry Pi 4        | 2GB  | FreeBSD 15 | Yes | ?     | probonopd |
-| Raspberry Pi 3        | 2GB  | FreeBSD 15 | Yes | ?     | probonopd |
-| Raspberry Pi Zero 2   | 256M | FreeBSD 15 | Yes | ?     | probonopd |
-| Tanix TX92 "TV Box"   | 2GB? | Debian     | Yes | Yes   | probonopd |
-| X96 "TV Box"          | 2GB  | Debian     | Yes | Yes   | probonopd |
+| Machine               | RAM  | OS         | Run | Build | Contact   | Notes |
+| ---                   | ---  |  ---       | --- | ---   | ---       | ---   |
+| 11gen Intel Framework | 16GB | FreeBSD 15 | Yes | Yes   | probonopd | Also GhostBSD |
+| Acer Revo RL85        | 4GB  | FreeBSD 15 | Yes | Yes   | probonopd | Also GhostBSD |
+| Raspberry Pi 500      | 8GB  | Devuan     | Yes | Yes   | probonopd | |
+| Raspberry Pi 5        | 4GB  | Devuan     | Yes | Yes   | probonopd | |
+|                       |      | FreeBSD 15 | Yes | Yes   | probonopd | |
+| Raspberry Pi 4        | 2GB  | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
+| Raspberry Pi 3        | 2GB  | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
+| Raspberry Pi Zero 2   | 256M | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
+| Tanix TX92 "TV Box"   | 2GB? | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
+| X96 "TV Box" s905x    | 2GB  | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
