@@ -17,4 +17,4 @@ We are interested in getting Gershwin to run on a variety of systems and archite
 | Raspberry Pi 500+     | 16GB | Devuan     | Yes | Yes   | pkgdemon  | |
 | Dell 780              |      |            | Yes | Yes   | brianth   | |
 | iMac 2009             |      |            |     |       | brianth   | | 
-| Lenovo E4551          |      |            | Yes | Yes   | brianth   ||
+| Lenovo E4551          |      |            | Yes | Yes   | brianth   | |
