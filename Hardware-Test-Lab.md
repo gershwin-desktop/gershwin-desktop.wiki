@@ -8,7 +8,7 @@ We are interested in getting Gershwin to run on a variety of systems and archite
 | Raspberry Pi 5        | 4GB  | Devuan     | Yes | Yes   | probonopd | |
 |                       |      | FreeBSD 15 | Yes | Yes   | probonopd | |
 | Raspberry Pi 4        | 2GB  | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
-| Raspberry Pi 3        | 2GB  | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
+| Raspberry Pi 3        | 1GB  | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
 | Raspberry Pi Zero 2   | 256M | FreeBSD 15 | Yes | ?     | probonopd | Used microSD card built on Raspberry Pi 5 |
 | Tanix TX92 "TV Box"   | 2GB? | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
 | X96 "TV Box" s905x    | 2GB  | Debian     | Yes | Yes   | probonopd | https://github.com/devmfc/debian-on-amlogic |
