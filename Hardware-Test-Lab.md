@@ -16,5 +16,5 @@ We are interested in getting Gershwin to run on a variety of systems and archite
 | Lenovo T420           | 8GB  | FreeBSD 15 | Yes | Yes   | pkgdemon  | Also GhostBSD |
 | Raspberry Pi 500+     | 16GB | Devuan     | Yes | Yes   | pkgdemon  | |
 | Dell 780              |      |            | Yes | Yes   | brianth   | |
-| iMac 2009             |      |            |     |       | brianth   | | 
+| iMac 2009             |      |            | Yes | Yes   | brianth   | | 
 | Lenovo E4551          |      |            | Yes | Yes   | brianth   | |
