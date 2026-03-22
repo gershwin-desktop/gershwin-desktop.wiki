@@ -8,6 +8,9 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Added rpcbind pkg for devuan required by DirectoryServices
 * Fix libdispatch patch
 
+## Gershwin workspace
+* Fixed thumbnail generation, enabled it by default, and made it automatic with FSWatcher
+
 ## Gershwin Components ##
 * Added ALSA backend support for testing and setting sound alerts
 * Added support for critical group mapping (audio, video, render, input) for all Gershwin users created by dscli
