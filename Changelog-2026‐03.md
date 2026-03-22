@@ -8,7 +8,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Added rpcbind pkg for devuan required by DirectoryServices
 * Fix libdispatch performance patch so it applies to latest upstream changes
 
-## Gershwin workspace
+## Gershwin Workspace
 * Fixed thumbnail generation, enabled it by default, and made it automatic with FSWatcher
 
 ## Gershwin Components ##
