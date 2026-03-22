@@ -1,5 +1,8 @@
 Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 
+## GNUstep bugs affecting Gershwin
+* (Application Menus and NSPopUpButtons don't stay open anymore after releasing mouse button)[https://github.com/gnustep/libs-gui/issues/336]
+
 ## Gershwin Build ##
 * Added rpcbind pkg for devuan required by DirectoryServices
 * Fix libdispatch patch
