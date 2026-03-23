@@ -17,5 +17,8 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Convert Sound prefpane from manual timers to dispatch
 * Modified SudoAskPass to use Gershwin DirectoryServices to only prompt for password when required, validate password, and fix password authentication
 
+## Gershwin SystemPreferences ##
+* The app was locking up cycling between prefpanes and crashing menu.  Replaced NSTimer with dispatch and proper draining for the app and all of the prefpanes currently installed by gershwin-build
+
 ## Gershwin on FreeBSD ##
 * Update pin in gershwin-build to fix ISO build
