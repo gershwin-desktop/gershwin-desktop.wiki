@@ -16,6 +16,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Added support for critical group mapping (audio, video, render, input) for all Gershwin users created by dscli
 * Convert Sound prefpane from manual timers to dispatch
 * Modified SudoAskPass to use Gershwin DirectoryServices to only prompt for password when required, validate password, and fix password authentication
+* Modified LoginWindow to cleanup forked processes such as GNUstep pasteboard server so sessions do not launch with zombies
 
 ## Gershwin SystemPreferences ##
 * The app was locking up cycling between prefpanes and crashing menu.  Replaced NSTimer with dispatch and proper draining for the app and all of the prefpanes currently installed by gershwin-build
