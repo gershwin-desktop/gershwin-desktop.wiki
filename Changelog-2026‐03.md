@@ -10,6 +10,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 
 ## Gershwin Workspace
 * Fixed thumbnail generation, enabled it by default, and made it automatic with FSWatcher
+* Added vendor detection for X11 server to distinguish Xorg vs XLibre
 
 ## Gershwin Components ##
 * Added ALSA backend support for testing and setting sound alerts
