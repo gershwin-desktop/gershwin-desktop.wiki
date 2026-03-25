@@ -4,9 +4,9 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * [Application Menus and NSPopUpButtons don't stay open anymore after releasing mouse button](https://github.com/gnustep/libs-gui/issues/336)
 * [clang 22 libs-base configure step fails on Linux](https://github.com/gnustep/libs-base/issues/589) - This has been patched in Gershwin to fix Arch Linux builds
 
-## Gershwin Build ##
-* Added rpcbind pkg for devuan required by DirectoryServices
-* Fix libdispatch performance patch so it applies to latest upstream changes
+## Gershwin Build is now Gershwin Developer ##
+* Complete reorganization to follow the pattern of other DOMAINS as /Developer
+* Now included in all ISOs to make development/bugfixing easier
 
 ## Gershwin Workspace
 * Fixed thumbnail generation, enabled it by default, and made it automatic with FSWatcher
@@ -26,15 +26,12 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 
 ## Gershwin on FreeBSD ##
 * Update pin in gershwin-build to fix ISO build
-* Added /Developer to build which contains the source code and build system for Gershwin
 
 ## Gershwin on Debian ##
 * Added DirectoryServices to ISO
 * Fixed service for LoginWindow
-* Added /Developer to build which contains the source code and build system for Gershwin
 
 ## Gershwin on Arch ##
 * Fixed ISO build due to out of date PGP keys
 * Added DirectoryServices to ISO
 * Fixed service for LoginWindow
-* Added /Developer to build which contains the source code and build system for Gershwin
