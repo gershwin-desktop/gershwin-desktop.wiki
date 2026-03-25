@@ -29,6 +29,9 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Modified LoginWindow to cleanup forked processes such as GNUstep pasteboard server so sessions do not launch with zombies
 * Fixed missing Screenshot icon, Added icons for SudoAskPass, Console
 
+## Gershwin System ##
+* Ensured coverage of DirectoryServices, LoginWindow setup in SystemPrepare.sh for FreeBSD, Linux (sys v init + systemd)
+
 ## Gershwin SystemPreferences ##
 * The app was locking up cycling between prefpanes and crashing menu.  Replaced NSTimer with dispatch and proper draining for the app and all of the prefpanes currently installed by gershwin-build which greatly improved stability
 
