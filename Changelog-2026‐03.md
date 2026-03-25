@@ -18,6 +18,9 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 ## Gershwin Eau Theme
 * Merged new Window Decorations contributed by @okt
 
+## Gershwin Window Manager
+* Merged new Window Manager fixes contributed by @okt and @sheffler
+
 ## Gershwin Components ##
 * Added ALSA backend support for testing and setting sound alerts
 * Added support for critical group mapping (audio, video, render, input) for all Gershwin users created by dscli
