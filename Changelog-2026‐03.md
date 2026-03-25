@@ -16,7 +16,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Fixed applying default wallpaper for new users
 
 ## Gershwin Eau Theme
-* Merged new Window Decorations contributed by @okt based on Probono's original design mockup
+* Merged new Window Decorations contributed by @okt based on Probono's design mockup
 
 ## Gershwin Window Manager
 * Merged new Window Manager fixes contributed by @okt and @sheffler
