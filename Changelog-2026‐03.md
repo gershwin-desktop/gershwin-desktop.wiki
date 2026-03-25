@@ -15,6 +15,9 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Added vendor detection for X11 server to distinguish Xorg vs XLibre
 * Fixed applying default wallpaper for new users
 
+## Gershwin Eau Theme
+* Merged new Window Decorations contributed by @okt
+
 ## Gershwin Components ##
 * Added ALSA backend support for testing and setting sound alerts
 * Added support for critical group mapping (audio, video, render, input) for all Gershwin users created by dscli
