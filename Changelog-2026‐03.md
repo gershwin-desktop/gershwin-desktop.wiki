@@ -1,5 +1,7 @@
 Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 
+![telegram-cloud-photo-size-1-5051212180023348173-y](https://github.com/user-attachments/assets/239bb53f-029c-45a6-8c08-e16776ac6d58)
+
 ## GNUstep bugs affecting Gershwin
 * [Application Menus and NSPopUpButtons don't stay open anymore after releasing mouse button](https://github.com/gnustep/libs-gui/issues/336)
 * [clang 22 libs-base configure step fails on Linux](https://github.com/gnustep/libs-base/issues/589) - This has been patched in Gershwin to fix Arch Linux builds
