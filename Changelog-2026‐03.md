@@ -28,6 +28,8 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Modified SudoAskPass to use Gershwin DirectoryServices to only prompt for password when required, validate password, and fix password authentication
 * Modified LoginWindow to cleanup forked processes such as GNUstep pasteboard server so sessions do not launch with zombies
 * Fixed missing Screenshot icon, Added icons for SudoAskPass, Console
+* Displays added support for saving settings and improvements for hot plug and multi monitor support
+* Fixed model display for Sharing so hostname can be changed, now apply only enables when there are changes to make
 
 ## Gershwin System ##
 * Ensured coverage of DirectoryServices, LoginWindow setup in SystemPrepare.sh for FreeBSD, Linux (sys v init + systemd)
