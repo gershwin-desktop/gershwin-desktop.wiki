@@ -4,7 +4,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 
 ## GNUstep bugs affecting Gershwin
 * [Application Menus and NSPopUpButtons don't stay open anymore after releasing mouse button](https://github.com/gnustep/libs-gui/issues/336)
-* [clang 22 libs-base configure step fails on Linux](https://github.com/gnustep/libs-base/issues/589) - This has been patched in Gershwin to fix Arch Linux builds
+* [clang 22 libs-base configure step fails on Linux](https://github.com/gnustep/libs-base/issues/589) - This was patched in Gershwin to fix Arch Linux builds, RFM later fixed and patch was removed
 
 ## Gershwin Build is now Gershwin Developer ##
 * Complete reorganization to follow the pattern of other DOMAINS as /Developer
