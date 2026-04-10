@@ -20,6 +20,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 
 ## Gershwin Window Manager
 * Merged new Window Manager fixes contributed by @okt and @sheffler
+* More fixes to compositing mode
 
 ## Gershwin Components ##
 * Added ALSA backend support for testing and setting sound alerts
@@ -30,6 +31,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 * Fixed missing Screenshot icon, Added icons for SudoAskPass, Console
 * Displays added support for saving settings and improvements for hot plug and multi monitor support
 * Fixed model display for Sharing so hostname can be changed, now apply only enables when there are changes to make
+* Various fixes to menu to make Command menu always appear, and more responsive when switching apps
 
 ## Gershwin System ##
 * Ensured coverage of DirectoryServices, LoginWindow setup in SystemPrepare.sh for FreeBSD, Linux (sys v init + systemd)
