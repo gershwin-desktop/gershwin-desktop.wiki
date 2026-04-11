@@ -40,6 +40,12 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-04-11
 ## Gershwin SystemPreferences ##
 * The app was locking up cycling between prefpanes and crashing menu.  Replaced NSTimer with dispatch and proper draining for the app and all of the prefpanes currently installed by gershwin-build which greatly improved stability
 
+## Assistants ##
+* AssistantFramework helps creating wizard-style assistants that guide users through tasks such as installation, etc.
+* InstallationAssistant allows users to install the system to disk
+* CreateLiveMediaAssistant allows users to download and write Live images to removable disks
+More assistants to come in the future
+
 ## Gershwin on FreeBSD ##
 * Update pin in gershwin-build to fix ISO build
 
