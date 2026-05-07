@@ -1,6 +1,6 @@
 Covering the month leading up to the GNUstep Official Meeeting on 2026-05-13
 
-<alt="image" src="https://github.com/user-attachments/assets/57ab8837-218e-4e55-b601-8225d5a5af3f" />
+<src="https://github.com/user-attachments/assets/57ab8837-218e-4e55-b601-8225d5a5af3f" />
 
 Pull request for sidebar underway
 Pull request for Menu speed improvements is underway
