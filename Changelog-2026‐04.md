@@ -1,8 +1,6 @@
 Covering the month leading up to the GNUstep Official Meeeting on 2026-05-13
 
- <img src="https://github.com/user-attachments/assets/feaf5744-c317-4f06-9832-2b55660706ac"
-       style="max-width: 100%; height: auto;"                                                                                                                                                                                                                   
-       alt="ss_clean">     
+<img src="https://github.com/user-attachments/assets/3e355dfd-e253-4fea-a09f-5c8e3e999aaa" alt="" />
 
 * Pull request for Workspace File Viewer sidebar underway
 
