@@ -4,6 +4,10 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-05-13
        style="max-width: 100%; height: auto;"                                                                                                                                                                                                                   
        alt="ss_clean">     
 
-Pull request for sidebar underway
-Pull request for Menu speed improvements is underway
-Large refactoring of WindowManager to fix most compositing issues and enable compositing by default completed
+* Pull request for sidebar underway
+
+* Pull request for Menu speed improvements is underway
+
+* Large refactoring of WindowManager to fix most compositing issues and enable compositing by default completed
+
+* Reworked CI jobs that were using Cirrus to GitHub Actions since cirrus is going EOL in June
