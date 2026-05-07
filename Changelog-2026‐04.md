@@ -4,7 +4,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-05-13
        style="max-width: 100%; height: auto;"                                                                                                                                                                                                                   
        alt="ss_clean">     
 
-* Pull request for sidebar underway
+* Pull request for Workspace File Viewer sidebar underway
 
 * Pull request for Menu speed improvements is underway
 
