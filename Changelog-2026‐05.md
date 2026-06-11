@@ -3,6 +3,9 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-06-13
 * Fixed language support for Installation Assistant (screenshot needed)
 * Gershwin on Devuan ISO added
 
+Menu
+* Improved performance (note: 2 PRs still to be merged)
+
 Workspace: Sidebar
 * Improve spacing of headings in sidebar
 * Show newly mounted volumes in sidebar of existing windows
