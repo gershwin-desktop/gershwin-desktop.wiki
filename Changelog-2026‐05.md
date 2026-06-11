@@ -4,7 +4,7 @@ Covering the month leading up to the GNUstep Official Meeeting on 2026-06-13
 * Gershwin on Devuan ISO added
 
 Eau
-* Remove orphan dropdown menus
+* Clear "stuck" orphan dropdown menus
 * Fix submenu vertical position
 * Animate the default button (the one which reacts to Enter) by default
 
