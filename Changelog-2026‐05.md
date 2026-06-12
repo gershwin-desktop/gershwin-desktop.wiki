@@ -35,3 +35,6 @@ Workspace: Miscellaneous papercuts
 * Fix background color in Spatial mode
 * Add context menu in browser view
 * Provide wrapped mount/eject tools
+
+Network Browser
+* Show TXT entries for published services
