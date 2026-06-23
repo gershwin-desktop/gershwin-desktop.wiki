@@ -6,8 +6,9 @@ Follow https://github.com/gershwin-desktop/gershwin-build instructions.
 
 For testing, there are Live ISOs available at
 * https://github.com/gershwin-desktop/gershwin-on-freebsd (usually most up-to-date)
-* https://github.com/gershwin-desktop/gershwin-on-arch (also want: Artix)
-* https://github.com/gershwin-desktop/gershwin-on-debian (also want: Devuan)
+* https://github.com/gershwin-desktop/gershwin-on-arch (TODO: also want: Artix)
+* https://github.com/gershwin-desktop/gershwin-on-devuan (Debian without systemd; preferable)
+* https://github.com/gershwin-desktop/gershwin-on-debian
 * https://github.com/pkgdemon/gershwin-on-nextbsd ([NextBSD](https://nextbsd.org/) itself is _very_ early in development, only Intel graphics are supported so far)
 * https://github.com/gershwin-desktop/gershwin-on-ghostbsd (currently unmaintained)
 
