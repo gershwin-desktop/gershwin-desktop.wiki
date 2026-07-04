@@ -1,4 +1,4 @@
-# Changelog‑2026‑07
+# Changelog‑2026-07
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 
