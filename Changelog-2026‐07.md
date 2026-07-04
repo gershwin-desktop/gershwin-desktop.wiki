@@ -13,6 +13,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 * Trash and network volumes now work properly in Spatial mode
 * Only existing directories are listed in the sidebar
 * Improved drag-and-drop behavior
+* Branch `metadata` implements Spatial persistence of items in an interoperable way for Finder compatibility
 
 ## Look and Feel (Eau Theme)
 * Buttons are now pill-shaped throughout the desktop, with a consistent minimum width
