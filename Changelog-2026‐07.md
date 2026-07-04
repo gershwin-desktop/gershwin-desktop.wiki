@@ -1,9 +1,9 @@
 Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 
 ## New Applications
-* **SystemProfiler** — see hardware and software info about your computer
-* **Stickies** — post notes on your desktop
-* **Player** — new media player using __libs-av__ with internet radio catalog, album art view, and playlist management; volume and playback settings remembered across sessions
+* **SystemProfiler** - see hardware and software info about your computer
+* **Stickies** - post notes on your desktop
+* **Player** - new media player using __libs-av__ with internet radio catalog, album art view, and playlist management; volume and playback settings remembered across sessions
 
 ## Desktop & File Management (Workspace)
 * Workspace starts up more than twice as fast and no longer drains CPU when idle
