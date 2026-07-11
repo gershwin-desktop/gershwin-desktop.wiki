@@ -1,5 +1,9 @@
 Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 
+## Sound
+* Now uses __dmix__ which allows multiple output streams to be played at the same time; this seems to fix Jitsi
+* Sound playback via ALSA works more reliably
+
 ## New Applications
 * **SystemProfiler** - see hardware and software info about your computer
 * **Stickies** - post notes on your desktop
@@ -65,13 +69,6 @@ It starts to behave... properly
 * Your computer is now announced on the network immediately via mDNS, so `hostname.local` works right away
 * More reliable service status checks on FreeBSD and other BSDs
 * The Sharing preference pane no longer overwrites the hostname field while you are typing
-
-## Sound
-* Now uses __dmix__ which allows multiple output streams to be played at the same time; this seems to fix Jitsi
-* Audio devices have stable IDs, so your default device choice is remembered
-* Alert volume is now applied properly and confirmed with a sound
-* The currently active device is highlighted
-* Sound playback via ALSA works more reliably
 
 ## Login & System
 * Cleaner login window after a failed authentication attempt
