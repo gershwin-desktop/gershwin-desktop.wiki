@@ -51,6 +51,10 @@ It starts to behave... properly
 * "Log Out" renamed from "Logout" in menus and dialogs
 * Disk format and ISO write dialogs use standard alert-style confirmation
 
+## WindowManager
+* Shows navigation dropdown on Spatial windows (WIP)
+* Asks to force quit unresponsive applications
+
 ## Look and Feel (Eau Theme)
 * Buttons are now pill-shaped throughout the desktop, with a consistent minimum width
 * Dialog windows open centered on screen using the golden ratio
