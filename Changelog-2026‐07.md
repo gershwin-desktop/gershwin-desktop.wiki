@@ -29,15 +29,17 @@ It starts to behave... properly
 * Shift-Enter to enter a newline without command execution
 
 ## Desktop & File Management (Workspace)
-* Workspace starts up more than twice as fast and no longer drains CPU when idle
+* Fixed columns view bug
+* File extensions hidden by default for a cleaner look
+* Initial performance optimizations
 * Network browsing (mDNS) no longer slows down startup or crashes if the discovery service isn't running
 * Under "Network" in the sidebar, your own computer is no longer shown
 * Spatial mode: better icon grid layout, rounded selection squares, working Select All and escape to deselect
 * Trash and network volumes now work properly in Spatial mode
 * Only existing directories are listed in the sidebar
-* Improved drag-and-drop behavior
 * implements **Spatial persistence** of items in an interoperable way for Finder compatibility (WIP)
 * File extensions can be hidden or shown via a preference (hidden by default), with live updates across all views
+* Improved drag-and-drop behavior (WIP)
 * View menu shows checkmarks for the current view mode (Icons/List/Columns) and navigation mode (Browsing/Spatial)
 * Keyboard shortcuts: Cmd+Up/Cmd+Shift+Up to open the enclosing folder, Cmd+Shift+Down to open a folder, Spacebar for Get Info
 * Arrow keys auto-select the first item when nothing is selected; desktop arrow navigation behaves correctly
@@ -77,15 +79,14 @@ It starts to behave... properly
 * The Sharing preference pane no longer overwrites the hostname field while you are typing
 
 ## Login & System
-* Cleaner login window after a failed authentication attempt
-* PC speaker beeps are disabled on Devuan
-* File extensions hidden by default for a cleaner look
-* SHELL defaults to bash when currently set to sh or unset
-* Automounter improvements and better Devuan support
 * Apple EFI variable for keyboard language is honored
 * Keyboard layout detection added for Raspberry Pi
+* Cleaner login window after a failed authentication attempt
+* SHELL defaults to bash when currently set to sh or unset
+* Automounter improvements and better Devuan support
 
 ## Under the Hood
+* Experimental gershwin-on-nextbsd Live ISO is now available
 * Gershwin now builds and runs on OpenBSD
 * All component repos now build against a pinned Gershwin stack via gershwin-developer, ensuring consistent builds on FreeBSD, Arch Linux, Debian, and OpenBSD
 * NextBSD build fixes: non-Mach libdispatch, mDNS zeroconf support, and BlocksRuntime linkage
