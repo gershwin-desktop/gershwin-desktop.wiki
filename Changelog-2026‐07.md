@@ -13,7 +13,18 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 * Trash and network volumes now work properly in Spatial mode
 * Only existing directories are listed in the sidebar
 * Improved drag-and-drop behavior
-* Branch `metadata` implements Spatial persistence of items in an interoperable way for Finder compatibility
+* implements **Spatial persistence** of items in an interoperable way for Finder compatibility (WIP)
+* File extensions can be hidden or shown via a preference (hidden by default), with live updates across all views
+* View menu shows checkmarks for the current view mode (Icons/List/Columns) and navigation mode (Browsing/Spatial)
+* Keyboard shortcuts: Cmd+Up/Cmd+Shift+Up to open the enclosing folder, Cmd+Shift+Down to open a folder, Spacebar for Get Info
+* Arrow keys auto-select the first item when nothing is selected; desktop arrow navigation behaves correctly
+* Thumbnails are generated automatically when enabled in preferences
+* Type-to-select is now case-insensitive
+* "Open as Folder" in the context menu for app bundles
+* Browser column count stays consistent when resizing the window
+* Fixed a rare crash in icon layout animation
+* "Log Out" renamed from "Logout" in menus and dialogs
+* Disk format and ISO write dialogs use standard alert-style confirmation
 
 ## Look and Feel (Eau Theme)
 * Buttons are now pill-shaped throughout the desktop, with a consistent minimum width
@@ -23,6 +34,10 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 * Keyboard shortcut symbols in menus use proper Unicode (⌃⌥⌘⇧) with Shift after Command
 * The system beep respects your alert volume setting
 * About panels show a centered layout with clickable website links and app icons from the theme
+* Full keyboard navigation for menus (arrow keys, Enter, Escape) and dialogs (arrow keys cycle between buttons)
+* Disabled menu items shown in lighter grey
+* Submenu positioning fixed when overflowing past the screen edge
+* Fixed a bug that caused high CPU usage when idle
 
 ## Windows (Window Manager)
 * No more screen tearing or frozen pixels in compositor mode
@@ -38,6 +53,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 * Right-click a terminal for a context menu with Copy, Paste, and other options
 * Text selection auto-scrolls when you drag past the visible area
 * Better cursor handling — programs like alsamixer display correctly
+* Bracketed paste mode: pasting multiline text into bash and readline apps handles newlines properly
 
 ## Sharing & Networking
 * Your computer is now announced on the network immediately via mDNS, so `hostname.local` works right away
@@ -53,7 +69,11 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 ## Login & System
 * Cleaner login window after a failed authentication attempt
 * PC speaker beeps are disabled on Devuan
+* File extensions hidden by default for a cleaner look
+* SHELL defaults to bash when currently set to sh or unset
+* Automounter improvements and better Devuan support
 
 ## Under the Hood
 * Gershwin now builds and runs on OpenBSD
 * All component repos now build against a pinned Gershwin stack via gershwin-developer, ensuring consistent builds on FreeBSD, Arch Linux, Debian, and OpenBSD
+* NextBSD build fixes: non-Mach libdispatch, mDNS zeroconf support, and BlocksRuntime linkage
