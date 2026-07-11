@@ -66,6 +66,7 @@ It starts to behave... properly
 * The Sharing preference pane no longer overwrites the hostname field while you are typing
 
 ## Sound
+* Now uses __dmix__ which allows multiple output streams to be played at the same time; this seems to fix Jitsi
 * Audio devices have stable IDs, so your default device choice is remembered
 * Alert volume is now applied properly and confirmed with a sound
 * The currently active device is highlighted
