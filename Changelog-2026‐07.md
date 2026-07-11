@@ -1,7 +1,7 @@
 Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 
 ## Sound
-* Now uses __dmix__ which allows multiple output streams to be played at the same time; this seems to fix Jitsi
+* On Linux with ALSA, now uses __dmix__ which allows multiple output streams to be played at the same time; this seems to fix Jitsi
 * Sound playback via ALSA works more reliably
 
 ## New Applications
