@@ -9,11 +9,13 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 
 It starts to behave... properly
 
+* TUI applications like `alsamixer`, `opencode` work reliably 
 * Web addresses (http/https) in terminal output are now underlined, blue, and clickable
 * Right-click a terminal for a context menu with Copy, Paste, and other options
 * Text selection auto-scrolls when you drag past the visible area
 * Better cursor handling — programs like alsamixer display correctly
 * Bracketed paste mode: pasting multiline text into bash and readline apps handles newlines properly
+* Shift-Enter to enter a newline without command execution
 
 ## Desktop & File Management (Workspace)
 * Workspace starts up more than twice as fast and no longer drains CPU when idle
