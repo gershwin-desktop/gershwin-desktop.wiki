@@ -13,7 +13,7 @@ For testing, there are Live ISOs available at
 | [Gershwin on Arch](https://github.com/gershwin-desktop/gershwin-on-arch/releases) | aarch64 | ? | ? | ? | TODO: also want Artix |
 | [Gershwin on Devuan](https://github.com/gershwin-desktop/gershwin-on-devuan/releases) | x86-64 | Y | Y✅ | Y | Debian without systemd; preferable |
 | [Gershwin on Devuan](https://github.com/gershwin-desktop/gershwin-on-devuan/releases) | aarch64 | ? | ? | ? | Debian without systemd; preferable |
-| [Gershwin on Debian](https://github.com/gershwin-desktop/gershwin-on-debian/releases) | x86-64 | x | (x) plymouth doesn't stop, wrong resolution | ? | |
+| [Gershwin on Debian](https://github.com/gershwin-desktop/gershwin-on-debian/releases) | x86-64 | Y | (Y) plymouth doesn't stop, wrong resolution | ? | |
 | [Gershwin on Debian](https://github.com/gershwin-desktop/gershwin-on-debian/releases) | aarch64 | ? | ? | ? | |
 | [Gershwin on NextBSD](https://github.com/pkgdemon/gershwin-on-nextbsd/releases) | x86-64 | x | x | ? | NextBSD itself is very early in development, only Intel graphics supported so far |
 | [Gershwin on GhostBSD](https://github.com/gershwin-desktop/gershwin-on-ghostbsd/releases) | x86-64 | ? | ? | ? | Currently unmaintained |
