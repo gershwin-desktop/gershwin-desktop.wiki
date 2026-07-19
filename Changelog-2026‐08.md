@@ -51,11 +51,13 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-08-08
 * Modal alerts abort cleanly when the dialog window is force-closed externally
 * Removed excessive debug logging; fixed submenu positioning, disabled text color, and a crash bug
 * **StepTalk** scripting auto-detected at build time, enabling scripting support in all apps (dev branch)
-* NSSearchField text vertically centred in the title rect (dev branch)
+* NSSearchField text vertically centred in the title rect (dev branch) 
 * Themed **NSSearchField** with cancel button, cursor tracking, Escape handling, and transparent field editor (dev branch)
 * Blue GNUmakefile document icon (dev branch)
 * Menu items with only an icon (no title) now draw the image as the title (dev branch)
 * Icon-as-title fix: swizzles `drawImageWithFrame:` instead of `imageWidth:` for correct rendering (dev branch)
+
+<img width="420" height="260" alt="image" src="https://github.com/user-attachments/assets/e6e9289c-c2c2-49c8-8ff8-5f4c8cb0251d" />
 
 ## Build & Developer Tools
 
