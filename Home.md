@@ -22,6 +22,10 @@ For testing, there are Live ISOs available at
 
 * https://github.com/gershwin-desktop/gershwin-desktop/wiki/Gershwin-on-Raspberry-Pi
 
+## Incompatible hardware
+
+Apple computers containing a **T2 chip** are not supported by most Linux and BSD operating systems by default. For Linux, a special kernel for machines containing a T2 chip is required. We are currently __not__ shipping this kernel on the Live ISOs, but users might try to install it. For more information, please see https://wiki.t2linux.org/.
+
 ## Getting help
 
 * https://github.com/orgs/gershwin-desktop/discussions
