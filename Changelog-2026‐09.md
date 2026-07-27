@@ -124,6 +124,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 ## Under the Hood
 
+* All gershwin-on-* Live ISOs not get built in one repository, https://github.com/gershwin-desktop/gershwin-desktop. A quick UI test runs, opens certain windows and checks for the presence of certain text strings using OCR
 * All component repos now consistently use lowercase bootstrap.sh and checkout.sh script names
 * RANDR/Xrandr handling moved out of the compositing manager into a hybrid event handler
 * Force C locale on all spawned tools across the codebase for consistent output parsing
