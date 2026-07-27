@@ -2,7 +2,7 @@
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
-## Desktop & File Management (Workspace)
+## Desktop and File Management (Workspace)
 
 * **Volume unmount** is now fully asynchronous - no more UI freeze when a network drive or disk takes time to unmount; conflict resolution and concurrent-unmount protection are built in
 * **Dock** auto-detects applications by process ID and no longer requires manual registration; a new kernel-level process monitor (pidfd on Linux, kqueue on BSD) eliminates PID-reuse races and polling
@@ -75,7 +75,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * SIGPIPE is ignored to prevent broken-pipe error loops; passwordless accounts no longer show a password field; PAM nullok fix prevents accepting any password on passwordless accounts
 * Keyboard layout detection runs at login, setting the UI language before NSApplication initializes
 
-## Keyboard & Input
+## Keyboard and Input
 
 * Keyboard layout detection added for **Raspberry Pi** on BSD systems
 * efivarfs is mounted automatically if not already available
@@ -104,7 +104,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 * **Copy Text** (OCR) via tesseract CLI - select a region and get text on your clipboard
 
-## Build & Developer Tools
+## Build and Developer Tools
 
 * **Catalog** expanded with Gorm (Interface Builder), ProjectCenter (IDE), McLaren Labs apps (MidiTalk, Synth80, MidiMon, MskFilterDemo, MskOrganDemo), SimpleAgenda, and Grr RSS Reader
 * Library auto-detection: Build looks for Libraries/ and libs/ subdirectories in cloned repos and builds them before the app
@@ -117,7 +117,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Dangling symlinks pointing into excluded directories are resolved
 * NextBSD detected and used for boot entry label and EFI directory naming
 
-## Distribution & Live ISOs
+## Distribution and Live ISOs
 
 * **Gershwin on Debian**: added libao, iw/wireless-tools, and openssh-server
 * Gershwin components now include commitcheck tool for scanning all repos for dirty files and unpushed commits
