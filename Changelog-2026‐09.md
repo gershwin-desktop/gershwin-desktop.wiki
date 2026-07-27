@@ -21,12 +21,12 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 * **Whisper** - speech-to-text transcription app using OpenAI's Whisper model: auto-downloads models at startup, supports ffmpeg and SoundBackend capture, custom vocabulary panel, Dock progress bar, and BSD compatibility
 * **BuildMonitorExtra** - menu bar extra that displays the status of your GitHub Actions workflows: green checkmark on success, red X on failure, configurable owner/repo/token, async networking with NSAlert on rate limit
-* **make_gorm** - command-line tool for compiling and decompiling Gorm interface files, enabling text-based editing of .gorm files in version control
+* **make_gorm** - command-line tool for compiling and decompiling Gorm interface files, enabling text-based editing of .gorm files in version control (did not work out as planned, will probably be removed; awaiting official solution from GNUstep)
 
 ## Preferences
 
-* **ColorSync** preference pane: enumerate displays via Xrandr, parse ICC profiles with lcms2, apply profiles via xcalib - all from a programmatic UI
-* **TimeZone** pane can now set the system time zone system-wide (via sudo); UTC checkbox added; changes notify ClockExtra via Distributed Objects
+* **ColorSync** preference pane: enumerate displays via Xrandr, parse ICC profiles with lcms2, apply profiles via xcalib - all from a programmatic UI "(WIP)
+* **TimeZone** pane can now set the system time zone system-wide (via sudo); UTC checkbox added; changes notify ClockExtra via Distributed Objects (WIP)
 * **Mouse** preference pane uses xinput for libinput pointer device configuration with numeric device IDs and broader device pattern detection
 * Preferences app has catch-all exception guards to prevent crashes from misbehaving panes, and load failures show a suppressed alert instead of crashing
 * Pane compatibility checks and PATH-based tool detection applied across all panes
