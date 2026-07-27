@@ -1,0 +1,131 @@
+# Changelog 2026-09
+
+Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
+
+## Desktop & File Management (Workspace)
+
+* **Volume unmount** is now fully asynchronous - no more UI freeze when a network drive or disk takes time to unmount; conflict resolution and concurrent-unmount protection are built in
+* **Dock** auto-detects applications by process ID and no longer requires manual registration; a new kernel-level process monitor (pidfd on Linux, kqueue on BSD) eliminates PID-reuse races and polling
+* **Dock icon protocol** extended: GNUstep apps keep their running dot even after sudo re-exec; the Dock refreshes launched state every 2 seconds via X11 window visibility
+* **About This Computer** has a "More Info..." button that opens SystemProfiler directly
+* **Low disk space** monitor alerts you when the root partition falls below 3% free space, checking at startup and every 2 minutes
+* **File extensions** can be hidden or shown via a preference, with live updates across all views
+* **Open With** menu now works: right-click any file to see and launch associated applications
+* **Audio file thumbnails**: embedded album art is extracted automatically for audio files via AVFoundation
+* **Spatial mode** icon positioning rewritten: positions persist reliably, support Finder-compatible metadata and .DS_Store, and the layout policy handles edge cases correctly
+* Screen artifacts during icon drag and Clean Up animation are fixed
+* Keyboard shortcuts added: Cmd+Up/Cmd+Shift+Up for enclosing folder, Cmd+Shift+Down to open a folder, Spacebar for Get Info
+* All translations synced and deduplicated across all supported languages
+
+## New Applications
+
+* **Whisper** - speech-to-text transcription app using OpenAI's Whisper model: auto-downloads models at startup, supports ffmpeg and SoundBackend capture, custom vocabulary panel, Dock progress bar, and BSD compatibility
+* **BuildMonitorExtra** - menu bar extra that displays the status of your GitHub Actions workflows: green checkmark on success, red X on failure, configurable owner/repo/token, async networking with NSAlert on rate limit
+* **make_gorm** - command-line tool for compiling and decompiling Gorm interface files, enabling text-based editing of .gorm files in version control
+
+## Preferences
+
+* **ColorSync** preference pane: enumerate displays via Xrandr, parse ICC profiles with lcms2, apply profiles via xcalib - all from a programmatic UI
+* **TimeZone** pane can now set the system time zone system-wide (via sudo); UTC checkbox added; changes notify ClockExtra via Distributed Objects
+* **Mouse** preference pane uses xinput for libinput pointer device configuration with numeric device IDs and broader device pattern detection
+* Preferences app has catch-all exception guards to prevent crashes from misbehaving panes, and load failures show a suppressed alert instead of crashing
+* Pane compatibility checks and PATH-based tool detection applied across all panes
+
+## TextEdit
+
+* **Undo and Redo** now work for plain text editing
+* Menu separator items restored in all menus for better visual grouping
+
+## Window Manager
+
+* **UTILITY** windows now get window decorations and are excluded from the task bar and pager
+* **Window Properties** dialog available from the snapping menu, showing X11 window attributes via XCB
+* X11 PutImage uploads are now banded to the server's maximum request length, fixing rendering issues on some hardware
+* Tooltip windows restack correctly above the Dock and are handled as undecorated windows
+* Desktop window no longer accepts focus or raises on click, preventing accidental keyboard input to the desktop
+* Menu.app shadow now renders at the bottom z-order behind all other windows
+* Shadow painting clips to exclude the window area via XFixes regions for a cleaner look
+* Close menu item added; a second close attempt force-quits the application
+
+## Look and Feel (Eau Theme)
+
+* **NSAlert** dialogs no longer become modal when message text and informative text are both empty, and alert panels float above all windows at the screen saver window level
+* Icon-only menu items now draw the image as the title, with the fix applied to the correct drawing method
+
+## Menu Bar
+
+* **Battery menu extra** shows a battery-charged icon when AC is plugged in and battery is full; uses monochrome SVG icons converted to PNG at build time
+* **Clock** width is now computed dynamically from the locale time format instead of a hardcoded reference; 12-hour formats with seconds are fully supported
+* Menu extra icons are sized dynamically to the menu bar height and support icon-only mode for Brightness, Sound, WLAN, and Battery
+* Width calculations fixed to match the actual NSMenuView layout, and Clock extra shows the date as a disabled menu item instead of a toggle
+* Search panel stays open correctly when its window level is set to NSStatusWindowLevel, and the app menu is not cleared while the search panel is open
+* Menu extra widths are computed per-item, preventing jitter when icons change
+
+## Sound
+
+* Sound framework uses shared backend libraries, supporting ALSA and OSS on their respective platforms
+* WLANExtra and SoundExtra share a common SoundBackend and NetworkBackend library, reducing code duplication
+* Volume Up/Down titles no longer get overwritten by refreshMenuItems
+
+## Login Window
+
+* **Language and keyboard layout** dropdown menus let you choose your preferences before logging in
+* **French and Spanish** localizations added; German translation improved ("Shut Down" -> "Ausschalten")
+* Runtime language switching reads .strings files directly
+* SIGPIPE is ignored to prevent broken-pipe error loops; passwordless accounts no longer show a password field; PAM nullok fix prevents accepting any password on passwordless accounts
+* Keyboard layout detection runs at login, setting the UI language before NSApplication initializes
+
+## Keyboard & Input
+
+* Keyboard layout detection added for **Raspberry Pi** on BSD systems
+* efivarfs is mounted automatically if not already available
+* Config-file staleness check uses a 1-hour safety margin; /etc/default/keyboard is parsed as fallback
+* xkbcomp inline keymap syntax fixed when keyboard variant is absent
+
+## Networking
+
+* **NetworkBrowser** opens discovered services directly via NSTask with double-click or Cmd-O
+* Captive portal detection extracted to shared code and hooked into WLANExtra
+* WLANExtra uses shared backends (SoundBackend + NetworkBackend) with wlanauth helper for WLAN connections
+
+## OnDemand (Package Manager)
+
+* **Direct file install** for .deb, .txz, .tbz, .tgz, .pkg.tar.* packages with dependency confirmation
+* **Installer Log window** replaces the old Details panel, streaming stdout live
+* **Progress parsers** for apt-get, pacman, and FreeBSD pkg with byte-level progress tracking
+* App wrapping with make_services registration for document type support
+* Lock detection with retry for all backends; custom About dialog via NSInfoPanel
+
+## Console
+
+* **User Logs** category added to the outline view, pointing to ~/Library/Logs
+
+## Screenshot
+
+* **Copy Text** (OCR) via tesseract CLI - select a region and get text on your clipboard
+
+## Build & Developer Tools
+
+* **Catalog** expanded with Gorm (Interface Builder), ProjectCenter (IDE), McLaren Labs apps (MidiTalk, Synth80, MidiMon, MskFilterDemo, MskOrganDemo), SimpleAgenda, and Grr RSS Reader
+* Library auto-detection: Build looks for Libraries/ and libs/ subdirectories in cloned repos and builds them before the app
+* German localization added to Build.app
+
+## FreeBSD Installer
+
+* UEFI boot entries managed with efibootmgr: activate new entries, purge stale ones by GUID
+* devd service stopped before partitioning to prevent conflicts
+* Dangling symlinks pointing into excluded directories are resolved
+* NextBSD detected and used for boot entry label and EFI directory naming
+
+## Distribution & Live ISOs
+
+* **Gershwin on Debian**: added libao, iw/wireless-tools, and openssh-server
+* Gershwin components now include commitcheck tool for scanning all repos for dirty files and unpushed commits
+
+## Under the Hood
+
+* All component repos now consistently use lowercase bootstrap.sh and checkout.sh script names
+* RANDR/Xrandr handling moved out of the compositing manager into a hybrid event handler
+* Force C locale on all spawned tools across the codebase for consistent output parsing
+* Multiple nil-window and null-pointer guards added across Window Manager, Preferences, and Eau Theme
+* Menu D-Bus menu importer and parser fixes for autoenablesItems and item ID dispatch
