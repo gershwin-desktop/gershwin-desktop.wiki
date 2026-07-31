@@ -2,6 +2,10 @@
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
+## For discussion
+
+* A git suitable text representation for `.gorm` files is needed. There used to be support for `.gmodel` files (plist files) but it was removed from Gorm: https://github.com/gnustep/apps-gorm/commit/3037cc008eeae86de1ba97e16b1f6873ad9b6baa. Could it be re-introduced and fixed?
+
 ## Desktop and File Management (Workspace)
 
 * **Volume unmount** is now fully asynchronous - no more UI freeze when a network drive or disk takes time to unmount; conflict resolution and concurrent-unmount protection are built in
