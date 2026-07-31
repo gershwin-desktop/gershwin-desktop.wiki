@@ -5,6 +5,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 ## For discussion
 
 * A git suitable text representation for `.gorm` files is needed. There used to be support for `.gmodel` files (plist files) but it was removed from Gorm: https://github.com/gnustep/apps-gorm/commit/3037cc008eeae86de1ba97e16b1f6873ad9b6baa. Could it be re-introduced and fixed?
+* It would be nice if https://www.gnustep.org/resources/documentation/ had "edit me on GitHub" buttons. E.g., https://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-faq/How-do-I-update-the-task-list_003f.html contains an outdated link...
 
 ## Desktop and File Management (Workspace)
 
