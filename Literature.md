@@ -10,3 +10,4 @@
 ## Icons
 
 * [History of Mac icons](https://basicappleguy.com/basicappleblog/macos-icon-history) - We are aiming at something welcoming to switchers from 2014.
+* [The Origin of the Inimitable Icons](https://blog.cocoia.com/2008/the-origin-of-the-inimitable-icons/) - Title says it all.
