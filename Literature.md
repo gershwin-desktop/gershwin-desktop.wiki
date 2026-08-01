@@ -1,6 +1,6 @@
 ## Human Interface Guidelines
 
-* [Archived [Human Interface Guidelines](https://github.com/gingerbeardman/apple-human-interface-guidelines). 
+* Archived [Human Interface Guidelines](https://github.com/gingerbeardman/apple-human-interface-guidelines). 
 
 ## Rhapsody
 
