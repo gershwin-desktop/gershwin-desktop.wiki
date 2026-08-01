@@ -23,6 +23,8 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **Spatial mode** icon positioning rewritten: positions persist reliably, support Finder-compatible metadata and .DS_Store, and the layout policy handles edge cases correctly
 * Screen artifacts during icon drag and Clean Up animation are fixed
 * Keyboard shortcuts added: Cmd+Up/Cmd+Shift+Up for enclosing folder, Cmd+Shift+Down to open a folder, Spacebar for Get Info
+* Moving an app to the Trash now offers to move its related application data (preferences, caches, logs) to the Trash as well
+* Directories show a short description as a tooltip in icon view and in a Description column in list view
 * All translations synced and deduplicated across all supported languages
 
 ## New Applications
@@ -36,8 +38,18 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **ColorSync** preference pane: enumerate displays via Xrandr, parse ICC profiles with lcms2, apply profiles via xcalib - all from a programmatic UI "(WIP)
 * **TimeZone** pane can now set the system time zone system-wide (via sudo); UTC checkbox added; changes notify ClockExtra via Distributed Objects (WIP)
 * **Mouse** preference pane uses xinput for libinput pointer device configuration with numeric device IDs and broader device pattern detection
+* **Sharing** pane reworked with tabbed services and AppearanceMetrics layout, no scrolling
 * Preferences app has catch-all exception guards to prevent crashes from misbehaving panes, and load failures show a suppressed alert instead of crashing
 * Pane compatibility checks and PATH-based tool detection applied across all panes
+
+## Display Scaling
+
+* A new **Scale Factor** slider in the Display preferences scales the entire desktop, from below 1.0 up to arbitrary values, with live updates
+* The **menu bar** keeps its full-screen width and scales its height with the scale factor, and re-applies its position shortly after resolution changes
+* The **Dock** re-tiles itself after resolution changes and scales its icons, and the **Desktop** scales its window, picture, grid, icons, and labels with the scale factor
+* **Window Manager** reacts live to scale factor changes: windows are re-framed, titlebars re-rendered, and the titlebar height stays in sync with the scale factor, fixing a resize gap
+* Window frame extents are published (via EWMH) so GNUstep apps place their content flush below the decorations instead of leaving a gap
+* The **Eau theme** scales all window decoration metrics - radii, line widths, fonts, and orb insets - with the scale factor
 
 ## TextEdit
 
@@ -54,11 +66,13 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Menu.app shadow now renders at the bottom z-order behind all other windows
 * Shadow painting clips to exclude the window area via XFixes regions for a cleaner look
 * Close menu item added; a second close attempt force-quits the application
+* Window placement now dodges the menu bar strut by using the work area, and the screen dimensions used for placement are read live after resolution changes
 
 ## Look and Feel (Eau Theme)
 
 * **NSAlert** dialogs no longer become modal when message text and informative text are both empty, and alert panels float above all windows at the screen saver window level
 * Icon-only menu items now draw the image as the title, with the fix applied to the correct drawing method
+* Buttons now always fit their translated titles - the width adjusts so no title is clipped
 
 ## Menu Bar
 
@@ -68,6 +82,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Width calculations fixed to match the actual NSMenuView layout, and Clock extra shows the date as a disabled menu item instead of a toggle
 * Search panel stays open correctly when its window level is set to NSStatusWindowLevel, and the app menu is not cleared while the search panel is open
 * Menu extra widths are computed per-item, preventing jitter when icons change
+* New **CPU** and **RAM** menu extras show live system load with a stable fixed width; a menu preference lets you toggle extras on and off
 
 ## Sound
 
@@ -121,6 +136,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 ## FreeBSD Installer
 
 * UEFI boot entries managed with efibootmgr: activate new entries, purge stale ones by GUID
+* Boot environments are only offered when the system root is ZFS, verified at install time
 * devd service stopped before partitioning to prevent conflicts
 * Dangling symlinks pointing into excluded directories are resolved
 * NextBSD detected and used for boot entry label and EFI directory naming
@@ -128,7 +144,9 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 ## Distribution and Live ISOs
 
 * **Gershwin on Debian**: added libao, iw/wireless-tools, and openssh-server
+* **XLibre** replaces Xorg on the Debian (now built on trixie), Devuan, and Arch Linux live ISOs; the Arch ISO is roughly 220 MB smaller thanks to UEFI booting via GRUB instead of systemd-boot
 * Gershwin components now include commitcheck tool for scanning all repos for dirty files and unpushed commits
+* FreeBSD package list adds nano and xdotool (the latter so Whisper can type into windows)
 
 ## Under the Hood
 
@@ -138,3 +156,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Force C locale on all spawned tools across the codebase for consistent output parsing
 * Multiple nil-window and null-pointer guards added across Window Manager, Preferences, and Eau Theme
 * Menu D-Bus menu importer and parser fixes for autoenablesItems and item ID dispatch
+* OpenBSD compatibility fixes for process monitoring and menu bar extras (library linking, kinfo_proc)
+* Zorin support in the build scripts; make uninstall support added for NextBSD
+* The libs-gui patch now only creates the app icon/miniwindow when explicitly requested (see For discussion)
+* Bundle identifiers normalized to io.github.gershwin-desktop across apps and extras
