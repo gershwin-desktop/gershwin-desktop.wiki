@@ -25,6 +25,9 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Keyboard shortcuts added: Cmd+Up/Cmd+Shift+Up for enclosing folder, Cmd+Shift+Down to open a folder, Spacebar for Get Info
 * Moving an app to the Trash now offers to move its related application data (preferences, caches, logs) to the Trash as well
 * Directories show a short description as a tooltip in icon view and in a Description column in list view
+
+<img width="1061" height="398" alt="image" src="https://github.com/user-attachments/assets/0f25c6ec-235b-4266-887a-c0f5f1a8fedf" />
+
 * All translations synced and deduplicated across all supported languages
 
 ## New Applications
