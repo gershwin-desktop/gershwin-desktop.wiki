@@ -4,6 +4,9 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 ## For discussion
 
+* Making standalone .app bundles that run on any Linux distribution (and FreeBSD with the Linuxulator), and making similar AppImages - https://github.com/gnustep/tools-make/pull/70 and [make_standalone and make_appimage](https://github.com/gershwin-desktop/gershwin-components/tree/dev/make_appimage)
+* We need a default theme to ship with those. The GNUstep theme should not be the GNUstep default theme since it is very different from what users expect today (e.g., scroll bars on the left side, strange rectangular windows in the bottom left, vertical menus, unfriendly colors, etc.), and gives the wrong first impression that GNUstep is stuck in the 80s
+* Make NSMiniWindow opt-in rather than opt-out([Patch](https://github.com/gershwin-desktop/gershwin-developer/blob/dev/Library/Patches/libs-gui/gsuppressappicon-no-create.patch))
 * A git suitable text representation for `.gorm` files is needed. There used to be support for `.gmodel` files (plist files) but it was removed from Gorm: https://github.com/gnustep/apps-gorm/commit/3037cc008eeae86de1ba97e16b1f6873ad9b6baa. Could it be re-introduced and fixed?
 * It would be nice if https://www.gnustep.org/resources/documentation/ had "edit me on GitHub" buttons. E.g., https://www.gnustep.org/resources/documentation/User/GNUstep/gnustep-faq/How-do-I-update-the-task-list_003f.html contains an outdated link...
 
