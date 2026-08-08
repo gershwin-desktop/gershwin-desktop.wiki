@@ -2,6 +2,10 @@
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
+## TODO
+
+Check nsdocktile badgeLabel gnustep
+
 ## Upstream PR overview
 
 | Patch | Upstream repo | PR | Status |
