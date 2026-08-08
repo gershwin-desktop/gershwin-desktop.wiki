@@ -53,7 +53,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 ## Preferences
 
-* **ColorSync** preference pane: enumerate displays via Xrandr, parse ICC profiles with lcms2, apply profiles via xcalib - all from a programmatic UI "(WIP)
+* **Color** preference pane: enumerate displays via Xrandr, parse ICC profiles with lcms2, apply profiles via xcalib - all from a programmatic UI (WIP)
 * **TimeZone** pane can now set the system time zone system-wide (via sudo); UTC checkbox added; changes notify ClockExtra via Distributed Objects (WIP)
 * **Mouse** preference pane uses xinput for libinput pointer device configuration with numeric device IDs and broader device pattern detection
 * **Sharing** pane reworked with tabbed services and AppearanceMetrics layout, no scrolling
@@ -115,11 +115,14 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * The menu bar placement is computed from the real screen geometry, not the window position, and the menu bar repositions correctly after resolution changes
 * The **power button** is now watched directly via evdev, so the physical power key always works, and logging out ends the session reliably
 
-## Sound
+## Sound and Networking
 
 * Sound framework uses shared backend libraries, supporting ALSA and OSS on their respective platforms
 * WLANExtra and SoundExtra share a common SoundBackend and NetworkBackend library, reducing code duplication
 * Volume Up/Down titles no longer get overwritten by refreshMenuItems
+* **NetworkBrowser** opens discovered services directly via NSTask with double-click or Cmd-O
+* Captive portal detection extracted to shared code and hooked into WLANExtra
+* WLANExtra uses shared backends (SoundBackend + NetworkBackend) with wlanauth helper for WLAN connections
 
 ## Login Window
 
@@ -138,12 +141,6 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Config-file staleness check uses a 1-hour safety margin; /etc/default/keyboard is parsed as fallback
 * xkbcomp inline keymap syntax fixed when keyboard variant is absent
 
-## Networking
-
-* **NetworkBrowser** opens discovered services directly via NSTask with double-click or Cmd-O
-* Captive portal detection extracted to shared code and hooked into WLANExtra
-* WLANExtra uses shared backends (SoundBackend + NetworkBackend) with wlanauth helper for WLAN connections
-
 ## OnDemand (Package Manager)
 
 * **Direct file install** for .deb, .txz, .tbz, .tgz, .pkg.tar.* packages with dependency confirmation
@@ -153,13 +150,10 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * OnDemand installs into the Utilities folder, where make_services scans it for the document types it handles
 * Lock detection with retry for all backends; custom About dialog via NSInfoPanel
 
-## Console
+## Console and Screenshot
 
-* **User Logs** category added to the outline view, pointing to ~/Library/Logs
-
-## Screenshot
-
-* **Copy Text** (OCR) via tesseract CLI - select a region and get text on your clipboard
+* **Console**: a **User Logs** category added to the outline view, pointing to ~/Library/Logs
+* **Screenshot**: **Copy Text** (OCR) via tesseract CLI - select a region and get text on your clipboard
 
 ## Build and Developer Tools
 
@@ -185,9 +179,16 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **make_appimage** now takes a pre-built .app bundle as input, locates appimagetool on PATH, and handles app icons; no submodule is needed anymore
 * **make_services** registers AppImage applications from their .desktop files and installs to /System/Library/Tools
 
+## Testing
+
+* UI automation scripts can now simulate pointing and clicking by driving the real component windows, and assert on what is shown (from window titles to checkmarks and table contents)
+* The scripts run against every build: they open certain windows and check for the presence of the expected text on Linux, FreeBSD, and OpenBSD
+* `make test` fails the build as soon as a UI test fails
+* The Window Manager gained a test suite covering crash recovery
+
 ## Under the Hood
 
-* All gershwin-on-* Live ISOs not get built in one repository, https://github.com/gershwin-desktop/gershwin-desktop. A quick UI test runs, opens certain windows and checks for the presence of certain text strings using OCR
+* All gershwin-on-* Live ISOs are built in one repository, https://github.com/gershwin-desktop/gershwin-desktop
 * All component repos now consistently use lowercase bootstrap.sh and checkout.sh script names
 * RANDR/Xrandr handling moved out of the compositing manager into a hybrid event handler
 * Force C locale on all spawned tools across the codebase for consistent output parsing
@@ -198,4 +199,3 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * The libs-gui patch now only creates the app icon/miniwindow when explicitly requested (see For discussion)
 * Bundle identifiers normalized to io.github.gershwin-desktop across apps and extras
 * Utility modules (FileSystem, Themes and Volumes, Fonts) are no longer built into System Preferences
-* UI test scripts added for the remaining components; tests run on FreeBSD and OpenBSD as well as Linux, and make test fails the build when a test fails
