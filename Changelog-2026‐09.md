@@ -15,7 +15,6 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 | `libs-gui/gsuppressappicon-no-create.patch` | gnustep/libs-gui | - | Not submitted |
 | `libs-gui/menu-transient.patch` | gnustep/libs-gui | - | Not submitted |
 | `libs-gui/nsopenurl-no-alert.patch` | gnustep/libs-gui | - | Not submitted |
-| `swift-corelibs-libdispatch/fix-timer-spin.patch` | apple/swift-corelibs-libdispatch | - | Not submitted |
 
 
 ## For discussion
