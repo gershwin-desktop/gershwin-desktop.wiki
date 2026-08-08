@@ -2,6 +2,22 @@
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
+## Upstream PR overview
+
+| Patch | Upstream repo | PR | Status |
+|---|---|---|---|
+| `libs-av/metadata.patch` | gnustep/libs-av | [#1](https://github.com/gnustep/libs-av/pull/1) | Open |
+| `libs-back/gpbs-incr-timeout.patch` | gnustep/libs-back | [#231](https://github.com/gnustep/libs-back/pull/231) | Open |
+| `libs-back/inter-bold.patch` | gnustep/libs-back | - | Not submitted |
+| `libs-back/net-wm-pid.patch` | gnustep/libs-back | [#159](https://github.com/gnustep/libs-back/pull/159) | Merged |
+| `libs-back/screen-frame-not-workarea.patch` | gnustep/libs-back | [#217](https://github.com/gnustep/libs-back/pull/217) | Open |
+| `libs-gui/dropdown-tracking.patch` | gnustep/libs-gui | [#818](https://github.com/gnustep/libs-gui/pull/818) | Merged |
+| `libs-gui/gsuppressappicon-no-create.patch` | gnustep/libs-gui | - | Not submitted |
+| `libs-gui/menu-transient.patch` | gnustep/libs-gui | - | Not submitted |
+| `libs-gui/nsopenurl-no-alert.patch` | gnustep/libs-gui | - | Not submitted |
+| `swift-corelibs-libdispatch/fix-timer-spin.patch` | apple/swift-corelibs-libdispatch | - | Not submitted |
+
+
 ## For discussion
 
 * Making standalone .app bundles that run on any Linux distribution (and FreeBSD with the Linuxulator), and making similar AppImages - https://github.com/gnustep/tools-make/pull/70 and [make_standalone and make_appimage](https://github.com/gershwin-desktop/gershwin-components/tree/dev/make_appimage)
