@@ -20,10 +20,12 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **File extensions** can be hidden or shown via a preference, with live updates across all views
 * **Open With** menu now works: right-click any file to see and launch associated applications
 * **Audio file thumbnails**: embedded album art is extracted automatically for audio files via AVFoundation
-* **Spatial mode** icon positioning rewritten: positions persist reliably, support Finder-compatible metadata and .DS_Store, and the layout policy handles edge cases correctly
+* **Spatial mode** icon positioning rewritten: positions persist reliably, support .DS_Store metadata, and the layout policy handles edge cases correctly
 * Screen artifacts during icon drag and Clean Up animation are fixed
 * Keyboard shortcuts added: Cmd+Up/Cmd+Shift+Up for enclosing folder, Cmd+Shift+Down to open a folder, Spacebar for Get Info
 * Moving an app to the Trash now offers to move its related application data (preferences, caches, logs) to the Trash as well
+* **AppImage** applications can be launched straight from the Open With menu, and their icons now appear in List view too
+* **DMG** disk images mount through apfs-fuse as a fallback when built-in support is not available
 
 <img width="700" height="303" alt="image" src="https://github.com/user-attachments/assets/d7d5ab48-c075-451c-98a3-879398d6793c" />
 
@@ -31,6 +33,15 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 <img width="1061" height="398" alt="image" src="https://github.com/user-attachments/assets/0f25c6ec-235b-4266-887a-c0f5f1a8fedf" />
 
+* Descriptions now also cover **files** and symlinked paths, plus the whole /dev and /sys trees; opening the /dev folder no longer hangs the file manager
+* **Archive Inspector**: inspect the contents of an archive without unpacking it, including the inner data of .deb packages
+* **Metadata file interop**: user tags, colored labels and custom icons are read and written in a compatible format, and unknown records written by other tools are preserved
+* Window geometry and icon positions are persisted in .DS_Store files that interoperate with other systems, with icon positions scoped to their folder
+* The **Dock** keeps pinned apps on the shelf when they quit, deduplicates duplicate entries, and stops stuck or endlessly bouncing app icons
+* **Go menu** jumps straight to Music, Pictures and Videos, and navigation commands stay available in every view
+* **Show/Hide Sidebar** toggles the sidebar of browsing views with a menu checkmark
+* **Run...** accepts a path that contains spaces, and typing in the dialog no longer wedges the app
+* **Inspector** now offers a popup to switch between Info, Contents and Comments, with a preview of the file contents; DEB archives show their payload files
 * All translations synced and deduplicated across all supported languages
 
 ## New Applications
@@ -38,6 +49,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **Whisper** - speech-to-text transcription app using OpenAI's Whisper model: auto-downloads models at startup, supports ffmpeg and SoundBackend capture, custom vocabulary panel, Dock progress bar, and BSD compatibility
 * **BuildMonitorExtra** - menu bar extra that displays the status of your GitHub Actions workflows: green checkmark on success, red X on failure, configurable owner/repo/token, async networking with NSAlert on rate limit
 * **make_gorm** - command-line tool for compiling and decompiling Gorm interface files, enabling text-based editing of .gorm files in version control (did not work out as planned, will probably be removed; awaiting official solution from GNUstep)
+* **SystemEmulator** - manage QEMU virtual machines from an assistant-style app, with the other desktop assistants given a proper menu bar too
 
 ## Preferences
 
@@ -56,6 +68,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **Window Manager** reacts live to scale factor changes: windows are re-framed, titlebars re-rendered, and the titlebar height stays in sync with the scale factor, fixing a resize gap
 * Window frame extents are published (via EWMH) so GNUstep apps place their content flush below the decorations instead of leaving a gap
 * The **Eau theme** scales all window decoration metrics - radii, line widths, fonts, and orb insets - with the scale factor
+* The X screen is resized for real after the resolution in System Preferences changes
 
 ## TextEdit
 
@@ -73,12 +86,20 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Shadow painting clips to exclude the window area via XFixes regions for a cleaner look
 * Close menu item added; a second close attempt force-quits the application
 * Window placement now dodges the menu bar strut by using the work area, and the screen dimensions used for placement are read live after resolution changes
+* **Window zoom animations**: opening a window fades it in and grows it out of the folder icon that launched it, and closing shrinks it right back onto that icon
+* **Crash resilience**: windows are added to the X save-set, so if the window manager ever crashes and restarts, your windows come back instead of being destroyed
+* Maximize and unmaximize are now exact reverses - no more windows jumping to the wrong size or position
+* Fixed stray stacking so windows no longer unexpectedly sit on top of one another
 
 ## Look and Feel (Eau Theme)
 
 * **NSAlert** dialogs no longer become modal when message text and informative text are both empty, and alert panels float above all windows at the screen saver window level
 * Icon-only menu items now draw the image as the title, with the fix applied to the correct drawing method
 * Buttons now always fit their translated titles - the width adjusts so no title is clipped
+* An app's **Dock icon now mirrors its progress bar**, so you can see downloads or file copies update from the Dock
+* Fixed the alert button pulse causing CPU and event storms while the dialog sits open
+* Menu rendering avoids CPU bursts by caching available font families
+* Text drawn in an unavailable system font falls back to the closest matching family with real glyphs
 
 ## Menu Bar
 
@@ -89,6 +110,10 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Search panel stays open correctly when its window level is set to NSStatusWindowLevel, and the app menu is not cleared while the search panel is open
 * Menu extra widths are computed per-item, preventing jitter when icons change
 * New **CPU** and **RAM** menu extras show live system load with a stable fixed width; a menu preference lets you toggle extras on and off
+* App menus stay in sync when switching apps, and menu actions are routed to the currently running app instance after it has been relaunched
+* The global menu no longer clears or hangs while its window tracking races, and shortcuts stay registered after an app switch
+* The menu bar placement is computed from the real screen geometry, not the window position, and the menu bar repositions correctly after resolution changes
+* The **power button** is now watched directly via evdev, so the physical power key always works, and logging out ends the session reliably
 
 ## Sound
 
@@ -103,6 +128,8 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Runtime language switching reads .strings files directly
 * SIGPIPE is ignored to prevent broken-pipe error loops; passwordless accounts no longer show a password field; PAM nullok fix prevents accepting any password on passwordless accounts
 * Keyboard layout detection runs at login, setting the UI language before NSApplication initializes
+* The login screen starts Xorg on the boot console, handing off to the X session seamlessly from the boot splash on the same terminal
+* The boot splash (plymouth) is now installed and configured consistently on Debian and Arch
 
 ## Keyboard and Input
 
@@ -123,6 +150,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **Installer Log window** replaces the old Details panel, streaming stdout live
 * **Progress parsers** for apt-get, pacman, and FreeBSD pkg with byte-level progress tracking
 * App wrapping with make_services registration for document type support
+* OnDemand installs into the Utilities folder, where make_services scans it for the document types it handles
 * Lock detection with retry for all backends; custom About dialog via NSInfoPanel
 
 ## Console
@@ -138,6 +166,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **Catalog** expanded with Gorm (Interface Builder), ProjectCenter (IDE), McLaren Labs apps (MidiTalk, Synth80, MidiMon, MskFilterDemo, MskOrganDemo), SimpleAgenda, and Grr RSS Reader
 * Library auto-detection: Build looks for Libraries/ and libs/ subdirectories in cloned repos and builds them before the app
 * German localization added to Build.app
+* Build attaches the menu bar on every launch path and quits cleanly after a build finishes
 
 ## FreeBSD Installer
 
@@ -153,6 +182,8 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * **XLibre** replaces Xorg on the Debian (now built on trixie), Devuan, and Arch Linux live ISOs; the Arch ISO is roughly 220 MB smaller thanks to UEFI booting via GRUB instead of systemd-boot
 * Gershwin components now include commitcheck tool for scanning all repos for dirty files and unpushed commits
 * FreeBSD package list adds nano and xdotool (the latter so Whisper can type into windows)
+* **make_appimage** now takes a pre-built .app bundle as input, locates appimagetool on PATH, and handles app icons; no submodule is needed anymore
+* **make_services** registers AppImage applications from their .desktop files and installs to /System/Library/Tools
 
 ## Under the Hood
 
@@ -166,3 +197,5 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 * Zorin support in the build scripts; make uninstall support added for NextBSD
 * The libs-gui patch now only creates the app icon/miniwindow when explicitly requested (see For discussion)
 * Bundle identifiers normalized to io.github.gershwin-desktop across apps and extras
+* Utility modules (FileSystem, Themes and Volumes, Fonts) are no longer built into System Preferences
+* UI test scripts added for the remaining components; tests run on FreeBSD and OpenBSD as well as Linux, and make test fails the build when a test fails
