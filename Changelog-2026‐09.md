@@ -8,7 +8,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 |---|---|---|---|
 | `libs-av/metadata.patch` | gnustep/libs-av | [#1](https://github.com/gnustep/libs-av/pull/1) | Open |
 | `libs-back/gpbs-incr-timeout.patch` | gnustep/libs-back | [#231](https://github.com/gnustep/libs-back/pull/231) | Open |
-| `libs-back/inter-bold.patch` | gnustep/libs-back | - | Not submitted |
+| `libs-back/inter-bold.patch` | gnustep/libs-back | - | [#174](https://github.com/gnustep/libs-back/pull/174) instead |
 | `libs-back/net-wm-pid.patch` | gnustep/libs-back | [#159](https://github.com/gnustep/libs-back/pull/159) | Merged |
 | `libs-back/screen-frame-not-workarea.patch` | gnustep/libs-back | [#217](https://github.com/gnustep/libs-back/pull/217) | Open |
 | `libs-gui/dropdown-tracking.patch` | gnustep/libs-gui | [#818](https://github.com/gnustep/libs-gui/pull/818) | Merged |
