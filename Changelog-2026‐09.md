@@ -44,6 +44,6 @@ Check nsdocktile badgeLabel gnustep
 ## Under the Hood
 
 * All component projects now install to the SYSTEM domain by default, keeping the LOCAL domain clean
-* A 64-bit run-loop handle issue in **libs-base** is fixed via an upstream patch applied during the build, preventing crashes in the main event loop on 64-bit systems
+* The integration of the main run loop with Apple libdispatch (swift-corelibs-libdispatch) is fixed on FreeBSD/NextBSD: a missing declaration previously truncated a 64-bit pipe handle, so main-queue blocks never ran and apps stalled
 * A build script for dingusppc was added to the system project
 * The last remaining uses of the libdispatch/GCD background threads were removed from the Workspace
