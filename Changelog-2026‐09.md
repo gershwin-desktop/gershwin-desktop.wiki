@@ -5,3 +5,45 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 ## TODO
 
 Check nsdocktile badgeLabel gnustep
+
+## Workspace (File Management)
+
+* New **View > Arrange Logically** command arranges icons in a meaningful order instead of randomly
+* Window birth animation now works on the BSDs as well
+* Viewer windows no longer drift or crash while opening and closing during the zoom animation
+* AppImage icons load on a background thread, and Dock icon updates no longer crash the file manager
+* A new metadata indexing framework powers file search and the menu bar's **Action Search** box
+
+## Menu Bar
+
+* New **Action Search** (Alt+Space) opens a search box in the menu bar: type to search applications, run commands, and jump to locations, with the first result highlighted so Return launches immediately; the panel closes automatically when you switch apps
+* The application menu now shows icons for running applications and preference panes, and gains a **System Preferences** submenu that lists every preference pane
+* Menu items and shortcuts stay registered after a menu-server restart, so app menus keep working
+
+## Look and Feel (Eau Theme)
+
+* Cut/Copy/Paste/Select All shortcuts now work in every text view across all apps
+* Dialog text uses the correct system font weights, and the default alert button uses the regular font instead of the bold headline font
+* Menu item icons are rendered at a fixed size with correctly spaced titles
+* Only one dropdown menu can be open at a time, fixing a crash when a stale panel was re-opened
+* Dialog buttons are spaced a consistent 12px apart, matching the standard, across all apps and the theme
+
+## Window Manager
+
+* The window manager no longer steals focus from the active window, and publishes which window is active for other applications to use
+
+## CreateLiveMediaAssistant
+
+* **Live Medium creation** streams image data out of a .zip on the fly instead of unpacking the whole archive first, and skips non-image entries for a much faster start
+* Progress reporting is accurate for large images, and the assistant can download directly from a URL even when the size is unknown (it queries the server first), with progress mirrored to the Dock
+
+## Testing
+
+* UI tests can also run in an isolated, nested desktop session you can watch live
+
+## Under the Hood
+
+* All component projects now install to the SYSTEM domain by default, keeping the LOCAL domain clean
+* The 64-bit run-loop handle issue in the core libraries is fixed via an upstream patch applied during the build
+* A build script for dingusppc was added to the system project
+* The last remaining uses of the libdispatch/GCD background threads were removed from the Workspace
