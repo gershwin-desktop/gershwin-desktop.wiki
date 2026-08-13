@@ -14,6 +14,11 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-07-11
 * **SystemProfiler** - see hardware and software info about your computer
 * **Stickies** - post notes on your desktop
 * **Player** - new media player using __libs-av__ with internet radio catalog, album art view, and playlist management; volume and playback settings remembered across sessions
+
+
+<img width="598" height="712" alt="image" src="https://github.com/user-attachments/assets/e676bef5-0479-4921-ae8e-5776d97c7705" />
+
+
 * **Build** - GUI and command-line developer tool for building GNUstep projects from source; opens GNUmakefiles with a native file dialog, runs autoreconf and configure automatically when needed, then builds and installs with progress display and live log output; accepts custom make arguments and falls back to headless console mode when no display is available, making it suitable for both interactive development and automated build scripts - Test e.g., with [this](https://github.com/gcasa/Breakout), [this](https://github.com/gcasa/Billiards)
 
 ## Terminal
