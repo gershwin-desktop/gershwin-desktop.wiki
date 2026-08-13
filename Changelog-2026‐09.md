@@ -44,6 +44,6 @@ Check nsdocktile badgeLabel gnustep
 ## Under the Hood
 
 * All component projects now install to the SYSTEM domain by default, keeping the LOCAL domain clean
-* The 64-bit run-loop handle issue in the core libraries is fixed via an upstream patch applied during the build
+* A 64-bit run-loop handle issue in **libs-base** is fixed via an upstream patch applied during the build, preventing crashes in the main event loop on 64-bit systems
 * A build script for dingusppc was added to the system project
 * The last remaining uses of the libdispatch/GCD background threads were removed from the Workspace
