@@ -5,6 +5,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 ## For discussion
 
 * https://mediawiki.gnustep.org/index.php/Terminal.app - remove all "nongnu" links, they are leading nowhere
+* https://github.com/gnustep/libs-gui/issues/914 apply gain when playing sounds (we use this in Player.app)
 
 ## TODO
 
