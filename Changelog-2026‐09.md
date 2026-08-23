@@ -12,7 +12,7 @@ Check nsdocktile badgeLabel gnustep
 
 ## Hobbies (outside of Gershwin Desktop)
 
-Build.app contains third-party applciations such as these:
+Build.app contains third-party applications such as these:
 
 <img width="420" height="260" alt="image" src="https://github.com/user-attachments/assets/e0f35bc8-84c4-42e0-82cf-36de5aea4d33" />
 
@@ -20,9 +20,7 @@ Build.app contains third-party applciations such as these:
 
 Native client for The Lounge IRC server (bouncer)
 
-<img width="1194" height="689" alt="image" src="https://github.com/user-attachments/assets/9e576e8f-d23e-495a-af74-07a9282a44b5" />
-
-
+<img width="960" height="475" alt="image" src="https://github.com/user-attachments/assets/e40700a8-9d6c-4e6f-94f4-16981c4bb80a" />
 
 ## Workspace (File Management)
 
