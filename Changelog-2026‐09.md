@@ -66,7 +66,7 @@ Native client for The Lounge IRC server (bouncer)
 
 ## Disk Utility
 
-* Early work on a revived **Disk Utility**: disk management with privilege prompting and live tool progress, restoring disks from image files with checksum-verified writes, and whole-disk verify including FreeBSD/NextBSD; not yet enabled in builds (dev branch)
+* Early work on **Disk Utility**: disk management with privilege prompting and live tool progress, restoring disks from image files with checksum-verified writes, and whole-disk verify; not yet enabled in builds (dev branch)
 
 ## Testing
 
