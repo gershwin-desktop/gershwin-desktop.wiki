@@ -1,4 +1,4 @@
-# How to install Gershwin Desktop from developer branches
+## Installing Gershwin Desktop from developer branches
 
 ```
 git clone -b dev https://github.com/gershwin-desktop/gershwin-developer.git /Developer
@@ -10,3 +10,6 @@ dscli init
 /System/Library/Scripts/SystemPrepare.sh
 reboot
 ```
+
+After the reboot is complete you can login as `admin` with no password. Passwords can be set and users can be managed with `sudo dscli`.
+
