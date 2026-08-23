@@ -10,6 +10,20 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 
 Check nsdocktile badgeLabel gnustep
 
+## Hobbies (outside of Gershwin Desktop)
+
+Build.app contains third-party applciations such as these:
+
+<img width="420" height="260" alt="image" src="https://github.com/user-attachments/assets/e0f35bc8-84c4-42e0-82cf-36de5aea4d33" />
+
+### The Lounge 
+
+Native client for The Lounge IRC server (bouncer)
+
+<img width="1194" height="689" alt="image" src="https://github.com/user-attachments/assets/9e576e8f-d23e-495a-af74-07a9282a44b5" />
+
+
+
 ## Workspace (File Management)
 
 * New **View > Arrange Logically** command arranges icons in a meaningful order instead of randomly
