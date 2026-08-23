@@ -44,6 +44,9 @@ Native client for The Lounge IRC server (bouncer)
 * Menu item icons are rendered at a fixed size with correctly spaced titles
 * Only one dropdown menu can be open at a time, fixing a crash when a stale panel was re-opened
 * Dialog buttons are spaced a consistent 12px apart, matching the standard, across all apps and the theme
+* Long-running progress bars now play the **Glass** chime at alert volume when they complete, and the ripple animation runs until the job truly finishes
+* Very long alerts stay closable and never grow taller than roughly a third of the screen
+* **Glass** no longer appears in the alert sounds list; it is reserved for progress bar completions
 
 ## Window Manager
 
@@ -54,9 +57,21 @@ Native client for The Lounge IRC server (bouncer)
 * **Live Medium creation** streams image data out of a .zip on the fly instead of unpacking the whole archive first, and skips non-image entries for a much faster start
 * Progress reporting is accurate for large images, and the assistant can download directly from a URL even when the size is unknown (it queries the server first), with progress mirrored to the Dock
 
+## Documentation
+
+* A new **Help** application joins Applications > Utilities: it renders Markdown documents, man pages, and gsdoc framework documentation natively, and a filter field in the sidebar narrows topics as you type (dev branch)
+* Man pages are grouped by what they document instead of by section number (dev branch)
+* Framework documentation found on the system is indexed automatically, so references appear in Help out of the box (dev branch)
+* Help installs on distributions that lack bzip2/lzma development files, and on OpenBSD (dev branch)
+
+## Disk Utility
+
+* Early work on a revived **Disk Utility**: disk management with privilege prompting and live tool progress, restoring disks from image files with checksum-verified writes, and whole-disk verify including FreeBSD/NextBSD; not yet enabled in builds (dev branch)
+
 ## Testing
 
 * UI tests can also run in an isolated, nested desktop session you can watch live
+* UI tests can inspect tab views and switch tabs headlessly (dev branch)
 
 ## Under the Hood
 
@@ -64,3 +79,4 @@ Native client for The Lounge IRC server (bouncer)
 * The integration of the main run loop with Apple libdispatch (swift-corelibs-libdispatch) is fixed on FreeBSD/NextBSD: a missing declaration previously truncated a 64-bit pipe handle, so main-queue blocks never ran and apps stalled
 * A build script for dingusppc was added to the system project
 * The last remaining uses of the libdispatch/GCD background threads were removed from the Workspace
+* OpenBSD builds gained bzip2 and xz build dependencies (dev branch)
