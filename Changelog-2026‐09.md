@@ -5,11 +5,6 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-09-12
 ## For discussion
 
 * https://mediawiki.gnustep.org/index.php/Terminal.app - remove all "nongnu" links, they are leading nowhere
-* https://github.com/gnustep/libs-gui/issues/914 apply gain when playing sounds (we use this in Player.app)
-
-## TODO
-
-Check nsdocktile badgeLabel gnustep
 
 ## Hobbies (outside of Gershwin Desktop)
 
@@ -30,6 +25,10 @@ Native client for The Lounge IRC server (bouncer)
 * Viewer windows no longer drift or crash while opening and closing during the zoom animation
 * AppImage icons load on a background thread, and Dock icon updates no longer crash the file manager
 * A new metadata indexing framework powers file search and the menu bar's **Action Search** box
+* **Git badges** now appear on folders, updating automatically as files change using efficient kqueue watchers
+* A generic **extension system** lets plugins add context-menu items and badge overlays to Workspace
+* Opening folders with many files is faster: directory contents load lazily as rows become visible
+* Opening a folder containing a git repository no longer freezes Workspace
 
 ## Menu Bar
 
@@ -47,15 +46,30 @@ Native client for The Lounge IRC server (bouncer)
 * Long-running progress bars now play the **Glass** chime at alert volume when they complete, and the ripple animation runs until the job truly finishes
 * Very long alerts stay closable and never grow taller than roughly a third of the screen
 * **Glass** no longer appears in the alert sounds list; it is reserved for progress bar completions
+* Focus rings now appear only after pressing Tab, not when a window or dialog opens
+* Focus rings sit outside widgets as an overlay so clicking a dialog edge closes it
+* Adjacent toolbar buttons are drawn as a single unified bar with one divider
+* Tab view items can now be individually disabled (dev branch)
+* Sound volume is now applied correctly as gain on audio samples so volume controls work in all apps
 
 ## Window Manager
 
 * The window manager no longer steals focus from the active window, and publishes which window is active for other applications to use
+* Window birth and close animations are faster
+* Hovering over a shaded window shows a translucent preview without triggering the activity spinner
+* Windows positioned by an app in the bottom-left corner are ignored so the Window Manager can place them properly
+* The compositor no longer freezes when a window is shaded (dev branch)
 
 ## CreateLiveMediaAssistant
 
 * **Live Medium creation** streams image data out of a .zip on the fly instead of unpacking the whole archive first, and skips non-image entries for a much faster start
 * Progress reporting is accurate for large images, and the assistant can download directly from a URL even when the size is unknown (it queries the server first), with progress mirrored to the Dock
+
+## Terminal.app
+
+* Terminal resizing is more reliable and no longer corrupts the display
+* New Command-+/- shortcuts zoom the terminal text
+* The activity spinner now reliably reflects terminal output activity
 
 ## Documentation
 
@@ -68,10 +82,19 @@ Native client for The Lounge IRC server (bouncer)
 
 * Early work on **Disk Utility**: disk management with privilege prompting and live tool progress, restoring disks from image files with checksum-verified writes, and whole-disk verify; not yet enabled in builds (dev branch)
 
+## Books
+
+* **Books** is a new EPUB reader with click-to-flip pages, annotations, page numbers, search, and history
+* Books supports Readium LCP DRM with passphrase prompt, CSS layouts, and OPDS catalog browsing (dev branch)
+
 ## Testing
 
 * UI tests can also run in an isolated, nested desktop session you can watch live
 * UI tests can inspect tab views and switch tabs headlessly (dev branch)
+
+## Performance Profiler
+
+* A new **Performance Profiler** app measures per-process CPU usage and helps identify runaway threads (dev branch)
 
 ## Under the Hood
 
