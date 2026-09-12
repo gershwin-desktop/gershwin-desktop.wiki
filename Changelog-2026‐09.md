@@ -18,6 +18,20 @@ Native client for The Lounge IRC server (bouncer)
 
 <img width="960" height="475" alt="image" src="https://github.com/user-attachments/assets/e40700a8-9d6c-4e6f-94f4-16981c4bb80a" />
 
+### Build.app
+
+* Fixed a hang that could occur when Build.app tried to verify installed headers
+* Installed package headers are now detected correctly after installing new packages
+
+## Processes.app
+
+* New search box to filter the process list by name
+* New **Close** menu item (Alt+W) to quit a selected process
+
+## Sharing
+
+* New **Cloud Sync** toggle in the Sharing preference pane, using an rclone RC daemon
+
 ## Workspace (File Management)
 
 * New **View > Arrange Logically** command arranges icons in a meaningful order instead of randomly
@@ -35,6 +49,7 @@ Native client for The Lounge IRC server (bouncer)
 * New **Action Search** (Alt+Space) opens a search box in the menu bar: type to search applications, run commands, and jump to locations, with the first result highlighted so Return launches immediately; the panel closes automatically when you switch apps
 * The application menu now shows icons for running applications and preference panes, and gains a **System Preferences** submenu that lists every preference pane
 * Menu items and shortcuts stay registered after a menu-server restart, so app menus keep working
+* The search field's X button now clears the text, and pressing Escape also clears it
 
 ## Look and Feel (Eau Theme)
 
@@ -51,6 +66,7 @@ Native client for The Lounge IRC server (bouncer)
 * Adjacent toolbar buttons are drawn as a single unified bar with one divider
 * Tab view items can now be individually disabled (dev branch)
 * Sound volume is now applied correctly as gain on audio samples so volume controls work in all apps
+* **D-Bus** integration now works with GIMP and Viking, so their menus and objects are accessible
 
 ## Window Manager
 
@@ -59,6 +75,7 @@ Native client for The Lounge IRC server (bouncer)
 * Hovering over a shaded window shows a translucent preview without triggering the activity spinner
 * Windows positioned by an app in the bottom-left corner are ignored so the Window Manager can place them properly
 * The compositor no longer freezes when a window is shaded (dev branch)
+* Maximized windows no longer get incorrectly raised above other windows when a client requests focus
 
 ## CreateLiveMediaAssistant
 
@@ -103,3 +120,5 @@ Native client for The Lounge IRC server (bouncer)
 * A build script for dingusppc was added to the system project
 * The last remaining uses of the libdispatch/GCD background threads were removed from the Workspace
 * OpenBSD builds gained bzip2 and xz build dependencies (dev branch)
+* Fixed a build failure on musl-based Linux distributions where the library config directory was not created before writing to it
+* Corrected the Chromium binary path in the package manager
