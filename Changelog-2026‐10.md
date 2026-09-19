@@ -31,10 +31,10 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-10-10
 * The About panel fits its content at every scale factor (dev branch)
 * Fixed a crash when pressing a key on a button, and panels opened from a menu item are no longer closed by accident (dev branch)
 
-## New Themes
+## New Themes (not in Gershwin yet; WIP)
 
-* **George** is a new Platinum theme bringing the look, fonts and icons of Mac OS 8 to Gershwin, with icons drawn as shapes so they stay sharp at any size (dev branch)
-* **Kaleidoscope** draws the desktop using the color schemes people made for Classic Mac OS (dev branch)
+* **George** is a new Aaron/Platinum inspired theme
+* **Kaleidoscope** draws the desktop using the schemes people made for the Kaleidoscope application for Classic Mac OS
 
 ## Workspace (File Management)
 
