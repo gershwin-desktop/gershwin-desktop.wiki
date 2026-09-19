@@ -2,6 +2,10 @@
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-10-10
 
+## For discussion
+
+PRs wanted for these [libs-gui TODOs](https://gist.github.com/probonopd/7e998b0e597c497663934d2a8544093f)? Could the PR volume even be handled by the maintainers?
+
 ## Menu Bar
 
 * New **Force Quit** dialog in the Command menu
