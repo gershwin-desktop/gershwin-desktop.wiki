@@ -8,6 +8,10 @@
 
 * [DISCOVERING OPENSTEP: A Developer Tutorial.](https://wiki.preterhuman.net/images/c/cd/Rhapsody_DiscOS.pdf) Rhapsody Developer Release. 1997 Apple Computer, Inc. - Very interesting point in time when clearly NeXT emplyees were preparing NeXT technology to become Mac-like: "Imagine a Macintosh: (...) That looks a lot like the Mac OS, only better".
 
+## Tiger (2005)
+
+* [Welcome to Tiger](https://media.512pixels.net/downloads/OS-X-docs/10-4PPC/10.4%20PPC%20Welcome%20to%20Tiger.pdf
+
 ## Icons
 
 * [History of Mac icons](https://basicappleguy.com/basicappleblog/macos-icon-history) - We are aiming at something welcoming to switchers from 2014.
