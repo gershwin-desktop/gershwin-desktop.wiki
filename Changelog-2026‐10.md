@@ -9,112 +9,111 @@ PRs wanted for these [libs-gui TODOs](https://gist.github.com/probonopd/7e998b0e
 ## Menu Bar
 
 * New **Force Quit** dialog in the Command menu
-* **Action Search** results now hang off the search box as a single dropdown and stay above it without slowing down typing; Escape closes the box
-* The first letters typed into Action Search are no longer lost, and typing only goes there once the box is open (dev branch)
-* Keyboard shortcuts of GTK applications now work in the global menu
-* Menus of newly launched and relaunched applications keep working reliably
-* The **WLAN** menu shows signal strength and a lock for each network
-* Menu extra icons are sharp at scale factors 1 and 2, match the weight of the menu bar text, and turn to the highlight color while their menu is open
-* Open menu extra menus no longer rebuild themselves and flicker
+* **Action Search** is now a single dropdown hanging off the search box; it stays above it, typing stays fast, Escape closes it, and the first letters you type are no longer lost (dev branch)
+* Menus of **GTK, Qt and Electron** applications now show up in the global menu, and GTK keyboard shortcuts work; menus of newly launched and relaunched applications keep working reliably
+* New **Media** extra steers music and video players right from the menu bar (dev branch)
+* **Battery** menu can stop charging at a level you pick, keep the computer awake through the next lid close, switch the CPU power mode, and shows power draw and capacity (dev branch)
+* **Clock** menu gains a Global submenu with the time in the world's zones (dev branch)
+* The **WLAN** menu shows signal strength and a lock for each network, and keeps its network list once you are connected (dev branch)
+* Menu extras appear in their intended order with the clock rightmost, slide to their new places when one comes or goes, and every application menu title stays visible when the bar gets crowded (dev branch)
+* Menu extra icons are sharp at scale factors 1 and 2, match the weight of the menu bar text, turn to the highlight color while their menu is open, and no longer flicker
 * The volume, brightness, microphone mute and radio keys now work, including switching WLAN on the BSDs (dev branch)
-* Menu extras appear in their intended order with the clock rightmost (dev branch)
-* The build monitor keeps its status current without hitting GitHub's rate limit and no longer blocks the menu bar while checking (dev branch)
-* Fixed crashes when installing a new Menu while it is running and at startup (dev branch)
+* Menu uses much less memory and idles quietly instead of polling the screen; the build monitor stays within GitHub's rate limit without blocking the bar (dev branch)
+* Fixed crashes at startup, when installing a new Menu while it runs, and from the Clock extra; the menu bar no longer gets stuck on a window whose application stopped answering (dev branch)
 
 ## Look and Feel (Eau Theme)
 
-* Every menu shortcut is now shown, not just the ones using Command
-* Menu separators all have the same thickness, and gaps between menu items at fractional scale factors are gone
-* Menu bar icons are sharp and centered with the text next to them
-* The menu bar stays visible when clicked at scale factors other than 1.0
+* Every menu shortcut is shown, not just the ones using Command; separators have equal thickness and the gaps between items at fractional scale factors are gone
+* Submenus stay open while the pointer heads toward them, and Escape closes a menu instead of launching the highlighted item (dev branch)
+* The menu bar stays visible when clicked at scale factors other than 1.0, and the About panel fits its content at every scale factor
+* Copy works right after Select All from the global menu; long alert text stays sharp while scrolling
+* Dialogs that belong to a window now slide out of its titlebar as **sheets**, and **drawers** hang on their window in the classic look (dev branch)
+* Disabled checkboxes, radio buttons and sliders look disabled; window titles are centered and cut short before they reach the buttons (dev branch)
 * Return reaches the right button in every window, and default buttons pulse without draining resources in background windows
-* Fixed a crash when a window gets a default button
-* Copy works right after Select All from the global menu
-* Long alert text stays sharp while scrolling
-* Applications stay responsive while their menus are sent to the menu bar
-* The About panel fits its content at every scale factor (dev branch)
-* Fixed a crash when pressing a key on a button, and panels opened from a menu item are no longer closed by accident (dev branch)
+* Switch to another theme and back without logging out; running applications follow at once (dev branch)
+* Fixed crashes when a window gets a default button, when pressing a key on a button, and when an alert sheet is shown twice; panels opened from a menu item are no longer closed by accident (dev branch)
 
 ## New Themes (not in Gershwin yet; WIP)
 
 * **George** is a new Aaron/Platinum inspired theme
-* **Kaleidoscope** draws the desktop using the schemes people made for the Kaleidoscope application for Classic Mac OS
+* **Kaleidoscope** draws the desktop using the schemes people made for the Kaleidoscope application for Classic Mac OS, and shows download progress as it happens (dev branch)
 
 ## Workspace (File Management)
 
-* Desktop icons now drag, drop and rename just like icons in a folder window
-* Icon drags and marquee selection keep up with the pointer, and drops land exactly where they are aimed
-* A right click on empty space now acts like a left click there first
-* Viewer windows stay where they were after a **Clean Up**
-* When an application asks Workspace to show a file, the item is scrolled into view
-* The desktop background stays after a Workspace restart, and the screen keeps updating while a menu is open
-* Fixed crashes after closing a folder window and when opening About Workspace again
-* The low-disk warning no longer appears on Live systems
-* Icon badges and labels appear together with their icons instead of popping in later
-* **Spring-loaded folders**: folders in the Dock, the sidebar and the path bar spring open while dragging over them (dev branch)
-* Clicking a folder kept in the Dock shows its contents (dev branch)
-* The Desktop keeps its icon layout, and dragged icons look the same all the way to the drop (dev branch)
-* Browsing windows reopen at exactly the place and size they had (dev branch)
-* New and removed files show up on the Desktop and in viewers on the BSDs too (dev branch)
-* Fixed a crash when an application quits (dev branch)
-
-## Dock
-
-* The Dock shows only the applications of the current session
-* The Trash icon no longer shows up as a folder
+* Desktop icons drag, drop and rename just like icons in a folder window; drags and marquee selection keep up with the pointer and drops land where they are aimed
+* The Desktop keeps its icon layout; browsing windows reopen at the place and size they had; viewers stay put after **Clean Up**, which no longer overlaps labels at fractional scale factors
+* The desktop background stays after a restart; icon badges and labels appear together with their icons; the item an application asks to show is scrolled into view
+* A right click on empty space acts like a left click there first; the low-disk warning no longer appears on Live systems
+* Files **fly to the Trash** once the move is confirmed, Cmd+Delete moves to the Trash instead of emptying it, and other applications can send items to the Trash through Workspace (dev branch)
+* **Space** previews a file or desktop icon in a Quick Look window sized to 80 percent of the screen at any scale factor (dev branch)
+* The Dock shows only the applications of the current session, and the Trash icon no longer shows up as a folder
 * A launching application gets only one Dock icon (dev branch)
+* Dock icons are no longer dragged out by accident (dev branch)
+* Dock context menus and tooltips appear in front of the Dock
+* **Spring-loaded folders** open while dragging over them in the Dock, the sidebar and the path bar; clicking a folder in the Dock shows its contents (dev branch)
+* The Dock magnifies the icons under the pointer (dev branch)
+* Opening a DMG or ISO, or a stuck network mount, no longer freezes the desktop; folders with thousands of files open without a gigabyte of memory (dev branch)
+* Workspace and the Dock use far less memory and CPU while idle, and new and removed files show up on the BSDs too (dev branch)
+* Links like `claude://` open with their registered application, and Cancel really stops compressing and extracting (dev branch)
+* Dozens of crash and leak fixes: closing folder windows, About Workspace, damaged `.DS_Store` files, paused copies, Live Search folders, empty Info selections, odd window names, and applications quitting (dev branch)
 
 ## Window Manager
 
-* Window titles with accented and non-Latin characters are shown correctly, without stray trailing characters
-* The Alt-Tab switcher has the right size on HiDPI screens and a drop shadow following its rounded corners
-* Window decorations stay out of the menu bar and other reserved screen areas
-* Maximized windows are restored to their previous size after rolling them up, and no longer stay on top of other windows
-* Dock context menus and tooltips appear in front of the Dock
-* Windows snap reliably at the screen edges and unsnap when dragged away, with a complete snap outline at any scale factor (dev branch)
-* Themes can draw their own titlebar buttons and window borders (dev branch)
-* The Dock stays above windows, and window shadows stay steady while the desktop starts (dev branch)
+* **Alt-Tab** shows the real windows as a flow, each at its own aspect ratio, and has the right size on HiDPI screens with a shadow following its rounded corners
+* Palettes and floating notes such as Stickies stay out of F9 overview and Alt-Tab and above their documents; modal dialogs stay above their application's panels (dev branch)
+* New **Show Desktop** pushes windows to the screen edges; a window can be turned over to a plain back from the titlebar menu (dev branch)
+* Sheets and drawers follow their window through moves, resizes, minimizing and window manager restarts (dev branch)
+* Window titles with accented and non-Latin characters are shown correctly; decorations stay out of the menu bar and other reserved screen areas
+* Maximized windows return to their previous size after rolling up and no longer stay on top
+* Windows snap reliably at the screen edges and unsnap when dragged away; themes can draw their own titlebar buttons and borders (dev branch)
+* Smoother scrolling, half the memory and quiet idling; no more hang on quit or crash when a window vanishes, and shadows no longer stick to the wrong window (dev branch)
 
 ## System Preferences
 
-* The search field no longer crashes when pressing Escape
-* The names under the pane icons are readable again (dev branch)
-* **Startup Disk** finds sudo on Linux and the BSDs
-* The **Energy** pane no longer leaves sleep inhibitors running
+* **Mouse** has a section per pointing device class, each with its own acceleration curve, including a trackpad curve editor (dev branch)
+* Settings made in the panes are put back at every login, so mouse, keyboard, color and energy choices survive a restart (dev branch)
+* Changing the theme affects running applications at once (dev branch)
+* The search field no longer crashes on Escape; pane icon names are readable again (dev branch)
+* **Startup Disk** finds sudo on Linux and the BSDs; the **Energy** pane no longer leaves sleep inhibitors running
 
 ## Applications
 
-* **Terminal**: the window title stays steady while a program animates a spinner in it
-* **Screenshot**: delayed captures now catch open menus and tooltips as intended
+* **AppGarden** browses and installs applications from the AppImage catalog into ~/Applications; removed applications go to the Trash (dev branch)
+* **Software Update** keeps a source-built system in sync with the Gershwin repositories, tells a failed check from being up to date, and lets Control-click force a blocked row (dev branch)
+* New **Keychain** keeps passwords for any application that speaks the Secret Service protocol, **CrashReporter** collects crashes for the whole session, and **SetupAssistant** detects keyboard layout and language for the first steps (dev branch)
+* **Profiler** shows where a program spends time and memory with a flame graph and a terminal mode; **Processes** says which processes look broken and offers what to do (dev branch)
 * **System Profiler** no longer crashes when quitting (dev branch)
-* **Stickies**: notes stay reachable below the menu bar and roll up to the top (dev branch)
-* **Build.app** catalog gains NXVNCServer, a VIC-20 emulator, and the gcasa GNUstep apps PacMan, NetCheck, CpuCheck and MemWatch
+* **Player** gives the picture the whole screen with floating controls, and **Whisper** has one record button that also stops (dev branch)
+* **Terminal**: the title stays steady while a program animates a spinner; selection survives cursor blinks and new output; box-drawing, CJK, emoji and combining characters draw correctly (dev branch)
+* **Stickies**: notes stay reachable below the menu bar, roll up to the top, remember their scroll position and come to the front when clicked (dev branch)
+* New **Todo** app backed by a gist (dev branch)
+* **Screenshot**: delayed captures now catch open menus and tooltips as intended
+* **Build.app** catalog gains NXVNCServer, a VIC-20 emulator, MarkdownViewer and the gcasa GNUstep apps PacMan, NetCheck, CpuCheck and MemWatch
 * **InstallationAssistant** no longer crashes when talking to the Dock
 
 ## GNUstep Fixes
 
-* Views no longer redraw over themselves when the desktop is scaled (dev branch)
-* The I-beam cursor stays while typing in text views (dev branch)
-* Dialogs stay scrollable when opened while an application is busy (dev branch)
-* Applications no longer hang forever on quit and relaunch (dev branch)
-* The pasteboard server keeps running while applications still use it (dev branch)
+* Tooltips scale correctly, the open panel accepts a typed path, fonts refresh live, and table columns keep the width they were given (dev branch)
+* Views no longer redraw over themselves when the desktop is scaled; apps with autohiding scrollers no longer crash at fractional scales (dev branch)
+* The I-beam cursor stays while typing, and dialogs stay scrollable when opened while an application is busy (dev branch)
+* Applications no longer hang on quit and relaunch or freeze while a link they opened is on screen; a click outside a menu no longer chooses an item (dev branch)
+* The pasteboard server keeps running while applications use it, and a JPEG save no longer crashes (dev branch)
 
 ## Installation
 
 * The README points installation at gershwin-developer, consolidates the Live ISO links, and now covers NextBSD
-* The Devuan Live ISO ships the NVIDIA driver with KMS enabled
-* The Arch Linux Live ISO no longer includes the broadcom-wl package
+* The Devuan Live ISO ships the NVIDIA driver with KMS enabled; the Arch Linux Live ISO no longer includes the broadcom-wl package
 * Network configuration in Preferences works thanks to the added net-tools package (dev branch)
+* **NextBSD** is recognized, including its user and group directory (dev branch)
+* A **Windows** build of Gershwin and Workspace is taking shape (dev branch)
 
 ## Testing
 
-* UI tests can drag windows by their titlebar, click the close, minimize and zoom buttons, and check window geometry (dev branch)
-* UI tests can drop one item onto another, rest a drag on its target, send real key chords, and read the complete text of multi-line widgets (dev branch)
-* Several isolated UI test sessions can run side by side (dev branch)
-* Failing UI tests now show crash backtraces and the complete desktop logs; tests of disabled components are skipped (dev branch)
+* UI tests can drag windows, click titlebar buttons, check window geometry, drop one item onto another, send real key chords and read multi-line text (dev branch)
+* Several isolated UI test sessions run side by side; failing tests show crash backtraces and desktop logs, and tests of disabled components are skipped (dev branch)
 
 ## Under the Hood
 
-* Opal is patched and pinned so it builds on Arch Linux and OpenBSD (dev branch)
-* libs-corebase is removed for now because it breaks on arm64 (dev branch)
+* Opal is patched and pinned so it builds on Arch Linux and OpenBSD; libs-corebase is removed for now because it breaks on arm64 (dev branch)
+* Preference pane code is shared with the login step, and theme-independent behavior lives in its own bundle (dev branch)
 * Installing Menu keeps the LOCAL domain clean
