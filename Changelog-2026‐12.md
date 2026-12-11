@@ -62,11 +62,11 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-12-12
 
 ## Applications
 
-<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/36e8d4bd-489f-46d0-9c15-b5fd6c0ac8d0" />
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/0c4f000d-2a70-4236-a59f-db885f3ea05a" />
 
 * New **SoundLibrary** is a jukebox with albums, composers, duplicate finding, lyrics, a ten-band equalizer with presets per song, cross-fading, podcast downloads and song conversion (dev branch)
 
-<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/0c4f000d-2a70-4236-a59f-db885f3ea05a" />
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/3477f985-4da5-4101-b970-dd05e060e1db" />
 
 * New **PictureLibrary** keeps photos in events and albums with a viewer, editing and full screen slideshows that pan and zoom each photo and can play music from SoundLibrary (dev branch)
 
