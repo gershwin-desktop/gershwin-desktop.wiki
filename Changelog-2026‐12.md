@@ -62,9 +62,20 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-12-12
 
 ## Applications
 
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/36e8d4bd-489f-46d0-9c15-b5fd6c0ac8d0" />
+
 * New **SoundLibrary** is a jukebox with albums, composers, duplicate finding, lyrics, a ten-band equalizer with presets per song, cross-fading, podcast downloads and song conversion (dev branch)
+
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/0c4f000d-2a70-4236-a59f-db885f3ea05a" />
+
 * New **PictureLibrary** keeps photos in events and albums with a viewer, editing and full screen slideshows that pan and zoom each photo and can play music from SoundLibrary (dev branch)
+
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/f3fd2635-4279-46fc-a8bb-0df0dfcea84c" />
+
 * New **Preview** shows PDFs and images; PDF pages can be inserted, deleted, cut, copied and pasted between windows, search results are listed in the sidebar and Go to Page jumps by number (dev branch)
+
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/b3d1ab93-bf5f-4e5f-b7d9-3f3c7c4904e6" />
+
 * New **Scanner** scans documents and photos with any scanner the system supports, also from the printer's panel, and offers to install what scanning over USB needs, including on OpenBSD
 * **CrashReporter** shows a "quit unexpectedly" alert with the application's icon and a plain summary above the technical report, for every GNUstep application
 * **Player** queues songs to play next, cross-fades tracks, repeats one song, plays a list from a chosen item, shows file details, can shape the sound with an audio plug-in and reads several podcast feeds at once (dev branch)
