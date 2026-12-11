@@ -58,15 +58,6 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-12-12
 * **Keyboard** names the applied layout and the Command-key keyboard in plain words; **Sound**, **Color**, **Display**, **Sharing** and **Network** get tidier layouts and plain explanations when settings are missing or a list is empty (dev branch)
 * **Boot Environments** lists the real boot environments of the system and offers actions only while one is selected; **Global Shortcuts** shows what each shortcut does, with key combinations written as modifier symbols (dev branch)
 
-## Composer (New Music Studio)
-
-* New **Composer** is a music studio: arrange songs on tracks and clips, record and edit MIDI and audio, play VST3 instruments and effects, and use a mixer, automation lanes, session scenes, chord detection and a harmony toolbox (dev branch)
-* Composer comes with built-in sounds and adds downloadable SoundFonts, drum machine kits and open-source plug-ins from a plug-in store; a Sounds window lets you browse and hear the sounds of each instrument (dev branch)
-* Composer explains music while you work: attach notes to notes and plug-in controls, look up rhythm, harmony, form and mixing in a concepts dictionary, and write chord symbols in jazz and pop vocabulary (dev branch)
-* **Mix My Song** fixes and explains the mix track by track, **Master My Song** picks a mastering chain for a chosen style and era, and a Mastering window shows meters, an equalizer and a stereo display (dev branch)
-* MIDI controllers can learn any plug-in control, MIDI is shared over the network, and imported MIDI files arrive with sections, keys and repeated clips detected, with progress and a Cancel button (dev branch)
-* AI assistants can compose, arrange, automate, mix and master in Composer through a command line tool; a crash no longer loses unsaved songs (dev branch)
-
 ## Applications
 
 * New **SoundLibrary** is a jukebox with albums, composers, duplicate finding, lyrics, a ten-band equalizer with presets per song, cross-fading, podcast downloads and song conversion (dev branch)
