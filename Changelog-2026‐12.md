@@ -31,6 +31,9 @@ Covering the month leading up to the GNUstep Official Meeting on 2026-12-12
 
 * New **glass look** for controls: push buttons, steppers, color wells, checkboxes and radio buttons look like thick glass, buttons cast a soft shadow, the focus ring is a bright blue glow that goes when focus leaves, group boxes are rounded panels, tabs form one outline, and progress bars, table headers and disclosure triangles are redrawn
 * **Sliders** draw tick marks and have a slim arrow knob; the mouse wheel operates sliders, pop-ups, steppers, bound value fields and segmented controls; selected segments look pressed in with white text; pull-down arrows point down
+
+<img width="640" height="400" alt="image" src="https://github.com/user-attachments/assets/4e17984f-056e-41d1-ae00-941b53b51e1a" />
+
 * **Open and save dialogs** get a sidebar, list view and shortcuts, sort names without regard to case and numbers by value, close from the title bar like Cancel, and the Save panel expands with a sheet-like slide
 * **Keys**: dialogs answer Escape, Command-period, Command-D and Command-Delete; Escape in an alert presses Cancel instead of closing the document unsaved; text views take the Command and Option navigation, delete and find keys; tables select by typing and page in place; Command-` and Option-close work across windows
 * **Tables** fit a column on a divider double click, list views show every column, columns reach the edge of their scroll view and sorting by a heading shows the top of the list
