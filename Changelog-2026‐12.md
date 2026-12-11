@@ -2,7 +2,9 @@
 
 Covering the month leading up to the GNUstep Official Meeting on 2026-12-12
 
-## Workspace (File Management)
+## Workspace
+
+<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/d7997d4c-a9f2-4d02-aa96-8b03504165a4" />
 
 * **Get Info** opens an Info window per item with sections that open and close, a summary preview pane replaces the old Inspector, folder sizes are calculated without asking, a disk is called a Volume and shows its format and the same icon as on the desktop, the icon can be copied, pasted, cut and dropped onto, and German text fits (dev branch)
 * **Item Flow**: folder windows can show their items as a flow with icons standing on their reflection (dev branch)
