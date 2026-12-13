@@ -33,7 +33,7 @@ Covering the month leading up to the GNUstep Official Meeting on 2027-01-09
 
 * **TextEdit** gets classic menus and Preferences, documents titled Untitled, Untitled 2, sheets when closing or quitting with unsaved changes, a working Open Recent, Undo and Redo that say what they reverse, and safer saving that keeps other editors' backups (dev branch)
 * TextEdit speaks German, French, Spanish and Italian, opens large plain text files fast, saves plain text as UTF-8 by default, no longer opens a file in the wrong encoding and prints page numbers right (dev branch)
-* **Player** plays 4K video smoothly, decodes video on all processor cores and on the graphics card where it can (dev branch)
+* **Player** decodes video on all processor cores and on the graphics card where it can (dev branch)
 * **Build** offers Ink, a small rich text word processor, seven more example applications and more applications from other projects, and fetches the libraries they need first (dev branch)
 
 ## Session and System
