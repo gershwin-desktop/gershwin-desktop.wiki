@@ -23,6 +23,8 @@ Covering the month leading up to the GNUstep Official Meeting on 2027-01-09
 * **Title bar** corners are smooth circles, and the zoom button asks applications that zoom their own windows to do so (dev branch)
 * Dialogs of other programs stay above the window they belong to, a window its application resized can be resized from its new edges, and a click into a window that arranges itself is left to the application (dev branch)
 * The window manager follows a change of the scale factor without a restart, a closed window hands the focus to its application's front window, and title bars shine along their top edge like their buttons (dev branch)
+* Books can now open cbz and cbr comics
+<img width="365" height="283" alt="image" src="https://github.com/user-attachments/assets/b2248d07-9c79-4665-9bff-68fb9e72423a" />
 
 ## Look and Feel (Eau Theme)
 
